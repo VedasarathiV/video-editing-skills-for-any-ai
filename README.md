@@ -26,8 +26,6 @@ The skills were written for the DigiMartrix brand (black background, blue D and 
 
 ## The 14 skills (ranked by usefulness)
 
-## The 14 skills (ranked by usefulness)
-
 | # | Skill | What it does | Status |
 |---|-------|--------------|--------|
 | 1 | [Voiceover Edit Pipeline](01-voiceover-edit-pipeline/) | Voiceover-led edit pipeline: design-system-first, shot lists, storyboard stills, self-check | Pipeline live; render via fallback renderer |
