@@ -1,0 +1,5 @@
+name: "librosa"
+title: "librosa Beat Sync"
+description: "Analyse a music track for tempo and beat grid, then cut the edit on the beat."
+category: "Work and knowledge"
+include_in_prompt: false

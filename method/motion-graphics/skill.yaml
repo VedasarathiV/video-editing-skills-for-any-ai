@@ -1,0 +1,5 @@
+name: "motion_graphics"
+title: "Motion Graphics"
+description: "Create code-drawn motion graphics and AI video episodes in 9:16 and long-form, from style reference to beats to rendered MP4, using the repo toolkit."
+category: "Work and knowledge"
+include_in_prompt: true

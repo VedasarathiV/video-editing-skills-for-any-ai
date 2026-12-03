@@ -1,0 +1,5 @@
+name: "mcp_for_blender"
+title: "MCP for Blender"
+description: "Drive Blender from an agent for CGI-grade 3D scenes on the user's Mac, for launch videos and hero shots."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "hyperframes"
+title: "HyperFrames HTML to MP4"
+description: "Write video scenes as plain HTML and render them to MP4, with the fallback frame renderer for this VM."
+category: "Work and knowledge"
+include_in_prompt: false

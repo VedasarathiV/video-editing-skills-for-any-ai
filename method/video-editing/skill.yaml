@@ -1,0 +1,5 @@
+name: "video_editing"
+title: "Video Editing"
+description: "Assemble and edit 9:16 reels and long-form YouTube videos from generated clips, recorded footage, voiceover and music with ffmpeg, beat sync and a QC checklist."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "claude_animation_base"
+title: "Claude Animation Base"
+description: "Animate hand-painted characters with the p5.js brush kit for the AI story series, in 9:16 vertical."
+category: "Work and knowledge"
+include_in_prompt: false

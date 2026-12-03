@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build and render output
+out/
+build/
+dist/
+tmp/
+frames-*/
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.png
+!logo.png
+
+# Logs and local config
+*.log
+.env
+.DS_Store
