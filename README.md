@@ -12,6 +12,14 @@ These skills were developed for real video production — long-form YouTube vide
 
 **Setup:** follow the [full setup guide](SETUP.md) — prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
 
+**Quality:** every video ships against the [quality gates](QUALITY.md) — resolution and encode specs, −14 LUFS audio, captions, pacing, hook rule and the watch-once test, per video type.
+
+▶️ **Watch the intro (12 seconds):**
+
+![Intro video — what these skills build](intro-video.mp4)
+
+Social preview image: [logo.png](logo.png)
+
 ## What this is
 
 - **14 skills**, each adapted from a real open-source repo, ranked by how useful it actually is — not by stars. Each folder has `SKILL.md` (the method), `README.md` (what it does, when to use it, its status) and `skill.yaml`.
@@ -35,10 +43,10 @@ The skills work with any brand palette. Set your colours in your brand design fi
 | 1 | [Voiceover Edit Pipeline](01-voiceover-edit-pipeline/) | Voiceover-led edit pipeline: design-system-first, shot lists, storyboard stills, self-check | Pipeline live; render via fallback renderer |
 | 2 | [HTML-to-Video Renderer](02-html-to-video-renderer/) | Write scenes as plain HTML, render to MP4 — the camera for the code timeline | CLI 0.10.10 live; render blocked in sandboxed Chrome, fallback works |
 | 3 | [YouTube Research Studio](03-youtube-research-studio/) | Research what works: outliers, hooks, scripts in the creator's voice (11 skills) | Live; YouTube API key only for channel stats |
-| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Shot library live; Remotion render blocked, fallback works |
+| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Method live; 150-shot library in upstream repo (see gallery); Remotion render blocked, fallback works |
 | 5 | [Beat Sync](05-beat-sync/) | Beat and tempo analysis for music — cut the edit on the beat | Live; librosa 1.0.1 verified |
 | 6 | [Plan Griller](06-plan-griller/) | Relentless interview that sharpens a plan and builds the brand system first; also the English-coaching method | Live, no install |
-| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Style files live; plugin not run |
+| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Method live; 99 style files in upstream repo; plugin not run |
 | 8 | [Video Prompt Library](08-video-prompt-library/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | Live, read-only |
 | 9 | [Hand-Painted Animation Kit](09-hand-painted-animation-kit/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | Kit readable; character render untested |
 | 10 | [3D Scenes](10-3d-scenes/) | 3D scenes, cameras and lights in code, rendered to frames | Live; Three.js r187 verified |
@@ -62,7 +70,7 @@ Full requirements and per-skill setup: [docs/install-order.md](docs/install-orde
 
 ## How to use a skill
 
-Each skill folder is self-contained. An AI agent reads the folder's `SKILL.md` and follows it. Most skills need no install — the method is the skill. Where a tool is needed (ffmpeg, Node, Python, Chrome, beat-sync, Blender), the skill's README says so.
+Each skill folder is self-contained. An AI agent reads the folder's `SKILL.md` and follows it. Most skills need no install — the method is the skill. Where a tool is needed (ffmpeg, Node, Python, Chrome, librosa, Blender), the skill's README says so.
 
 A typical video runs the pipeline in this order:
 
@@ -80,7 +88,7 @@ plan-griller → youtube-research-studio → video-prompt-library / film-style-l
 ## Helper scripts
 
 - [`scripts/render_frames.js`](scripts/render_frames.js) — frame-capture renderer. Loads an HTML scene over `file://`, steps through time, screenshots each frame, encodes to MP4 with ffmpeg. Use it when HyperFrames or Remotion cannot render because headless Chrome refuses localhost pages. Needs `puppeteer-core`, a headless Chrome (`CHROME_PATH`), and ffmpeg. The scene must define `window.render(t)`.
-- [`scripts/beat_grid.py`](scripts/beat_grid.py) — beat grid for a music track. Prints tempo, beat times, downbeats and a cut list (one cut per bar) as JSON. Needs a Python environment with beat-sync installed.
+- [`scripts/beat_grid.py`](scripts/beat_grid.py) — beat grid for a music track. Prints tempo, beat times, downbeats and a cut list (one cut per bar) as JSON. Needs a Python environment with librosa installed (the audio-analysis tool Beat Sync uses).
 
 ## Honest limits
 

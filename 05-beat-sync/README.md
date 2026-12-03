@@ -12,6 +12,6 @@ Python audio and music analysis: tempo, beat tracking, downbeats, energy per bar
 
 ## Setup
 
-Needs a Python environment with beat-sync installed (`pip install librosa`). Run `python scripts/beat_grid.py music.mp3 --bpm-hint 120`.
+Needs a Python environment with librosa installed (`pip install librosa`) — librosa is the audio-analysis tool this skill (Beat Sync) uses. Run `python scripts/beat_grid.py music.mp3 --bpm-hint 120`.
 
 See `SKILL.md` in this folder for the full method.

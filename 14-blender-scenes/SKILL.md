@@ -14,9 +14,13 @@
 
 - Describe the scene in plain words and let the agent drive Blender. Check the render after each major change, not at the end.
 
+## Good output looks like
+
+- A CGI-grade shot that code could not draw, the render checked after each major change, scenes and frames kept in the project folder — then the shot passes the [quality gates](../QUALITY.md).
+
 - Pull assets from Poly Haven, Sketchfab, Hyper3D and Hunyuan3D when the scene needs models. Use free assets with a licence you have checked.
 
-- Keep every scene in the DigiMartrix palette. Black, blue, red and orange, with pixel-square accents.
+- Keep every scene in the content's palette. The default brand palette is black, blue, red and orange with pixel-square accents — use it for brand posts, other colours when the content needs them.
 
 ## Websites
 

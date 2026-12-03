@@ -2,7 +2,7 @@
 
 **Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
 
-**Status here:** Shot library live here; Remotion render blocked in sandboxed Chrome — the fallback renderer works instead.
+**Status here:** Method live here; the 150-shot library lives in the upstream repo — read it from the gallery. Remotion render blocked in sandboxed Chrome — the fallback renderer works instead.
 
 **Use it for:** Launch videos, product promos, build-in-public reels.
 

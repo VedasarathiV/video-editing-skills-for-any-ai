@@ -12,11 +12,11 @@
 
 - Name the style in plain words before you build it. Write down its colours, its texture, its pace and its one signature move.
 
-- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at styles/README.md, then read the one STYLE.md you picked.
+- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at `styles/README.md` in the upstream repo (link in CREDITS.md), then read the one STYLE.md you picked.
 
 - Adapt every Lemo style from 1920x1080 to 1080x1920 for reels. Change the frame, keep the grammar. Write the new frame size into the style prompt so nothing drifts back to landscape.
 
-- Never copy a Lemo STYLE.md word for word into commercial work. Its style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words for DigiMartrix.
+- Never copy a Lemo STYLE.md word for word into commercial work. Its style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words for your brand.
 
 - Take prompts from the video-prompt-library skill when you need a starting point. It holds 703 prompts in one repo and 18 full prompts with beat grids in the other. Copy the structure, swap in your topic, your brand and your colours.
 
@@ -84,7 +84,7 @@
 
 - Add the logo bug in the corner and the pixel-square accent. Keep both small and out of the caption zone.
 
-- Watch the finished render once and ask if it looks like a DigiMartrix video or a generic AI video. If it looks generic, add one real detail from the user's own work before you add any effect.
+- Watch the finished render once and ask if it looks like a real brand video or a generic AI video. If it looks generic, add one real detail from the user's own work before you add any effect. Then check it against the [quality gates](../../QUALITY.md) before handover.
 
 - Output is comparatively similar but better on cloud. Local renders work for drafts and tests. For the best final quality, render on a cloud run or the user's Mac.
 

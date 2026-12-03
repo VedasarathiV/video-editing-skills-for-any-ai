@@ -18,7 +18,7 @@
 
 - Transcribe with tools/transcribe.py, then tighten pauses and loudness with tools/tighten.py. For our work, skip transcription when we generated the voiceover ourselves. We already know the timings.
 
-- Write shots.py with one shot per visual change. Use the kinds from KINDS.md. Word screens, real app screens with markers, b-roll, GIFs and memes, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
+- Write shots.py with one shot per visual change. Use the kinds from [docs/KINDS.md](../docs/KINDS.md). Word screens, real app screens with markers, b-roll, GIFs and memes, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
 
 - Build with `python tools/edit_kit/build.py`. Check the storyboard stills first, then render with `npx hyperframes check && npx hyperframes render`.
 
@@ -26,7 +26,7 @@
 
 - Build brand/design.json once and reuse it. Colours, fonts, caption style, lower thirds and sound choices live there. Every video after the first follows it without new decisions.
 
-- Keep the DigiMartrix look in the design system. Black background, blue D and red or orange M, pixel squares, clean type.
+- Keep the brand look in the design system. The default brand look is a black background, blue D and red or orange M, pixel squares, clean type — colours are chosen per content, never forced.
 
 - Pace the edit so something new arrives on screen every 2 to 3 seconds. A still frame longer than that loses the viewer.
 
@@ -35,6 +35,10 @@
 - If HyperFrames render is blocked in your environment (headless Chrome refusing localhost pages), render the shots with the fallback renderer at `scripts/render_frames.js`. We do not use Antigravity: the agent writes the code timeline, the fallback renderer is the camera.
 
 - Check the finished video against the script word by word with tools/final_check.py. Fix any shot that does not match what is being said.
+
+## Good output looks like
+
+- Every shot matches the script word for word, a new visual every 2–3 seconds, captions exact — and the video passes the [quality gates](../QUALITY.md) before handover.
 
 ## Fix with timestamped notes, then copy styles
 

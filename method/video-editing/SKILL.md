@@ -8,7 +8,7 @@
 
 - Write a shot list before you render anything. One line per shot with its start time, what is on screen, and what the viewer should feel.
 
-- Keep every video in the DigiMartrix look. Black background, blue D and red or orange M, pixel squares, clean type. Never copy another creator's layout.
+- Keep every video in the brand look for its account. The default brand look is a black background, blue D and red or orange M, pixel squares, clean type — but colours are chosen per content, never forced. Never copy another creator's layout.
 
 - Work in 1080x1920 for reels and 1920x1080 for long-form YouTube. Decide the frame before you build anything, because every later step depends on it.
 
@@ -18,7 +18,7 @@
 
 - Generate the voiceover with your text-to-speech tool from the approved script. Keep one voice per series so the audience recognises it.
 
-- For a long script, chunk the voiceover with your TTS tool: write the script as speaker-labelled lines in a text file, synthesise the chunks in parallel and concatenate them. (In our setup this is `tts synthesize-script --script script.txt --output voiceover.mp3 --chunk-size 1200`; verified on a 63-second script in 5 chunks.)
+- For a long script, chunk the voiceover with your TTS tool: write the script as speaker-labelled lines in a text file, synthesise the chunks in parallel and concatenate them. (In our setup this is `tts synthesize-script --script script.txt --output voiceover.mp3 --chunk-size 1200 --speaker Veda=avocado_v2:MAI_03`; verified on a 63-second script in 5 chunks.)
 
 - Get the beat grid before you cut anything to music. Run `python scripts/beat_grid.py music.mp3 --bpm-hint 120` and place cuts on the bar starts it returns.
 
@@ -56,7 +56,7 @@
 
 - Render reels as H.264, yuv420p, 30 fps, AAC audio. Run `ffmpeg -i in.mp4 -c:v libx264 -pix_fmt yuv420p -r 30 -c:a aac out.mp4` for the final file.
 
-- Watch the finished video once all the way through before you hand it over. Check the first frame, every cut, every caption spelling, and the last frame.
+- Watch the finished video once all the way through before you hand it over. Check the first frame, every cut, every caption spelling, and the last frame. Then check it against the [quality gates](../../QUALITY.md) — resolution, −14 LUFS audio, captions, pacing, hook and the watch-once test.
 
 - Check loudness, length, frame size and file size against the brief. A reel must be 1080x1920 and under the platform limit. A long-form video must have chapters if it runs past 10 minutes.
 
@@ -98,7 +98,7 @@
 
 - Build the edit in this order. Design system, voiceover, word timings, shot list, storyboard stills, render, self-check.
 
-- Use the voiceover-edit-pipeline shape for long videos. One shot per visual change, kinds from its KINDS.md, word screens, real app screens with markers, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
+- Use the voiceover-edit-pipeline shape for long videos. One shot per visual change, kinds from [docs/KINDS.md](../../docs/KINDS.md), word screens, real app screens with markers, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
 
 - Edit for retention. Open with the payoff, not the intro. Cut any beat that does not earn the next one. Add a pattern interrupt every 30 to 60 seconds, a new visual, a question, a number, a change of pace. Never let a single static shot run past 10 seconds.
 

@@ -34,7 +34,7 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 ### Film Style Library — PROMPTS LIVE HERE, PLUGIN NOT RUN HERE
 
 - Style files are readable here. The plugin needs Claude Code, which is not used here.
-- Test: an Episode 01 master prompt uses its Whiteboard Explainer style, adapted to 9:16 and DigiMartrix colours.
+- Test: an Episode 01 master prompt uses its Whiteboard Explainer style, adapted to 9:16 with the project's brand colours.
 - Fallback: read the STYLE.md, adapt its structure, write the direction in your own words.
 - Watch out: STYLE.md prompts are CC BY-NC 4.0. Never copy one verbatim into commercial work.
 

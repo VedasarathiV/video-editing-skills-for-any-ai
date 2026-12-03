@@ -8,13 +8,17 @@
 
 - Add one effect at a time and check the still after each one. Two effects at once hide which one broke the image.
 
-- Keep the DigiMartrix palette after the grade. If Bloom washes the blue into white, lower the intensity until the blue reads again.
+- Keep the content's palette after the grade. If Bloom washes a brand colour into white, lower the intensity until it reads again.
 
 ## Render the scene
 
 - Render with the fallback renderer at `scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
 
 - Set the viewport to 1080x1920 for reels and 1920x1080 for long-form. Render at 30 fps unless the brief says otherwise.
+
+## Good output looks like
+
+- A subtle grade — brand colours still read after Bloom, one effect added at a time with the still checked after each — then the scene passes the [quality gates](../QUALITY.md).
 
 ## Websites
 

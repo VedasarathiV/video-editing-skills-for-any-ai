@@ -28,6 +28,10 @@
 
 - The session is done when the frontier is empty. Every branch visited, nothing left silently assumed. Only then start building.
 
+## Good output looks like
+
+- A written brand system (guidelines + palette file) and a decision tree with no silently assumed branch — every video after it follows the system without new decisions.
+
 ## Grill a video plan
 
 - Grill the series before the first episode. Grill the topic, the audience, the format, the length, the characters, the voice, the music and the posting schedule.

@@ -2,7 +2,7 @@
 
 **Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
 
-**Status here:** Style files live here; the plugin is not run (it needs Claude Code).
+**Status here:** Method live here; the 99 style files live in the upstream repo — read them from the gallery. The plugin is not run (it needs Claude Code).
 
 **Use it for:** The look for AI series episodes, motivational reels and long-form segments.
 

@@ -2,9 +2,9 @@
 
 ## Pick the shots
 
-- Open the shot gallery (link in CREDITS.md) and watch the shots before you pick them. The library holds 124 recipe cards and 150+ shots across 10 categories.
+- Open the shot gallery (link in CREDITS.md) and watch the shots before you pick them. The upstream library holds 124 recipe cards and 150+ shots across 10 categories — the method lives here, the files live in the upstream repo.
 
-- Capture the real product pages first. DigiMartrix pages, GitHub pages, the real app. Shotcraft frames are drawn from your own screenshots, never from a video model.
+- Capture the real product pages first. The brand's own pages, GitHub pages, the real app. Shotcraft frames are drawn from your own screenshots, never from a video model.
 
 - Pick shots that fit the product. Hero, feature, flow, comparison and close-up shots cover most launch videos.
 
@@ -19,6 +19,10 @@
 - Remotion renders over localhost, which some sandboxed Chrome builds block. Render the shots with the fallback renderer at `scripts/render_frames.js`.
 
 - Hand back an editable MP4. Keep the shot list and the screenshots in the project folder so the film can be re-cut.
+
+## Good output looks like
+
+- An editable MP4 where every frame comes from real product screenshots, the shot list and screenshots are kept in the project folder, and the film passes the [quality gates](../QUALITY.md) (hook in the first 2 seconds, a new visual every 2–3 seconds, captions, −14 LUFS audio).
 
 ## Websites
 

@@ -64,7 +64,7 @@ The top 4 run the whole pipeline: research what to make, write the code timeline
 - **Run 3–4 prompt iterations on the first output.** Three to four prompts usually give the better output, not one.
 - **A downloaded reference is never used as-is.** Reverse-engineer its visual DNA and rebuild from scratch.
 - **Every post needs real assets.** Real screenshots, real numbers, real footage — never placeholders.
-- **Colours are chosen per content.** The DigiMartrix palette (black, blue D, red/orange M, pixel squares) is the default for brand posts, never a mandate.
+- **Colours are chosen per content.** Set your brand palette in your brand design file — the methods do not depend on any particular colours.
 
 ## Honest gaps
 

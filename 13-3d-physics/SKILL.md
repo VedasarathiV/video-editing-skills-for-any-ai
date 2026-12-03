@@ -10,6 +10,10 @@
 
 - Check the physics in a still frame before you render. A single bad collision ruins the whole shot.
 
+## Good output looks like
+
+- No bad collision in the still, one collider per object, motion settled before the shot starts — then the scene passes the [quality gates](../QUALITY.md).
+
 ## Render the scene
 
 - Render with the fallback renderer at `scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.

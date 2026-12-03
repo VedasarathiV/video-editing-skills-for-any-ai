@@ -16,11 +16,15 @@
 
 - Rewrite the prompt for 9:16 vertical when the video is a reel. Change the frame, keep the grammar, and write the new frame size into the prompt.
 
-- Write the DigiMartrix palette into every adapted prompt. Black, blue, red and orange, with pixel-square accents.
+- Write the content's palette into every adapted prompt. The default brand palette is black, blue, red and orange with pixel-square accents — use it for brand posts, other colours when the content needs them.
 
 - Run three to four prompt iterations on the first output. Three to four prompts usually give the better output, not one.
 
 - Use the structure, do not copy a prompt verbatim into commercial work. opus-video-prompts has no licence file found. awesome-opus5-5-videos is MIT.
+
+## Good output looks like
+
+- A prompt structure reused with the topic, brand and colours swapped in, the companion video watched before committing, and 3–4 iterations on the first output — then the video passes the [quality gates](../QUALITY.md).
 
 ## Websites
 

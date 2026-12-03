@@ -19,6 +19,17 @@ The skills in this repo adapt methods from the open-source projects below. Each 
 | 3D Physics | https://github.com/pmndrs/react-three-rapier |
 | Blender Scenes | https://github.com/ahujasid/mcp-for-blender |
 
+## Galleries and companion sites
+
+The skills below point at a gallery or companion site in their instructions — these are the links. All verified live.
+
+| Skill in this repo | Gallery / companion site |
+|---|---|
+| Launch Shot Library | Shot gallery — all 150 shots with live previews: https://vincentwei1021.github.io/video-shotcraft/ |
+| Film Style Library | Style gallery — all 99 styles with demo films: https://lemomo-ai.github.io/lemo-opuscar/ |
+| Pixel Effects | Effect gallery — all 244 effects with live playback: https://patch-gg.github.io/pixelfx/ |
+| Video Prompt Library | Companion site — the video each awesome-opus5-5-videos prompt produces: https://skillry.dev/ai-videos/opus-5-5 |
+
 ## Licence notes
 
 - Film Style Library: the upstream project's code is MIT, but its `STYLE.md` prompts are **CC BY-NC 4.0**. This repo uses their structure only and writes the direction in its own words. Never copy a `STYLE.md` verbatim into commercial work.

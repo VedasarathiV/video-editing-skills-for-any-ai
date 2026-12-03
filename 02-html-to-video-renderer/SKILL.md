@@ -14,7 +14,7 @@
 
 - Keep each scene short. One idea per scene, one visual change every 2 to 3 seconds.
 
-- Write the DigiMartrix palette into every scene. Black, blue, red and orange, with pixel-square accents. Never ship a raw HyperFrames look. It visibly looks AI-made until you polish it to the brand.
+- Write the content's palette into every scene. The default brand palette is black, blue, red and orange with pixel-square accents — use it for brand posts, other colours when the content needs them. Never ship a raw HyperFrames look. It visibly looks AI-made until you polish it to the brand.
 
 - Run three to four prompt iterations on the first scene. Three to four prompts usually give the better output, not one.
 
@@ -27,6 +27,10 @@
 - Use the fallback renderer when HyperFrames is blocked. Write the scene as an HTML file that defines window.render(t), then run `node scripts/render_frames.js scene.html --out out.mp4 --seconds 6 --fps 30 --width 1080 --height 1920`. It captures frames over file:// and encodes them with ffmpeg. Verified working at 1080x1920.
 
 - Set TMPDIR to a directory with plenty of free space for any render. Renders fail on small tmpfs mounts for lack of space.
+
+## Good output looks like
+
+- A scene that renders clean at 1080x1920 (or 1920x1080 for long-form), no blank frames, text readable at phone size — watch the render once before handing it over, and check it against the [quality gates](../QUALITY.md).
 
 - Point HyperFrames at your headless Chrome with `HYPERFRAMES_BROWSER_PATH=<path-to-chrome>`. If your environment blocks Chromium downloads, point it at a Chrome you already have.
 

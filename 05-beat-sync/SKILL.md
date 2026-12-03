@@ -16,7 +16,11 @@
 
 - When the music has no clear beat, cut on the voiceover pauses instead of forcing a beat grid.
 
-- The helper script lives in `scripts/beat_grid.py` in this repo. It needs a Python environment with beat-sync installed (`pip install librosa`).
+- The helper script lives in `scripts/beat_grid.py` in this repo. It needs a Python environment with librosa installed (`pip install librosa`) — librosa is the audio-analysis tool this skill (Beat Sync) uses.
+
+## Good output looks like
+
+- Cuts landing on bar starts, no cut drifting off the beat by the end of the track, and the first four beats checked by ear before the full cut — then the edit passes the [quality gates](../QUALITY.md) for pacing and audio.
 
 ## Websites
 
