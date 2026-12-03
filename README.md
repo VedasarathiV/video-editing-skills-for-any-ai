@@ -1,10 +1,12 @@
 # Video Editing Skills for Any AI
 
-[![Video Editing Skills for Any AI](intro-banner.gif)](intro-video.mp4)
+<p align="center"><a href="intro-video.mp4"><img src="intro-banner.gif" width="100%" alt="Video Editing Skills for Any AI — click to watch the intro"></a></p>
 
+<p align="center">
 [![14 verified skills](https://img.shields.io/badge/skills-14_verified-2E7CF6)](README.md#the-14-skills-ranked-by-usefulness)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-22c55e)](LICENSE)
 [![Setup guide](https://img.shields.io/badge/setup-full_guide-2E7CF6)](SETUP.md)
+</p>
 
 **14 verified video-editing and motion-graphics skills for any AI agent — from research and scripting to code-drawn renders, beat-synced edits and 9:16 exports.**
 
