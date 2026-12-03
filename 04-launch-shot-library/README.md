@@ -1,6 +1,6 @@
 # Launch Shot Library
 
-**Status here:** Method live here; the 150-shot library is part of the skill. Remotion render blocked in sandboxed Chrome — the fallback renderer works instead.
+**Status here:** Method live here; the 150-shot library lives in the source library (see NOTICE.md). Remotion render blocked in sandboxed Chrome — the fallback renderer works instead.
 
 **Use it for:** Launch videos, product promos, build-in-public reels.
 

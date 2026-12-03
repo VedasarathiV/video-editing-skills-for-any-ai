@@ -2,7 +2,7 @@
 
 ## Pick a film style
 
-- Open the style index at `styles/README.md` and pick one of the 99 film styles in 15 categories. Read its STYLE.md before you use it.
+- Open the style index at https://lemomo-ai.github.io/lemo-opuscar/ and pick one of the 99 film styles in 15 categories. Read its STYLE.md before you use it.
 
 - Use Whiteboard Explainer for LinkedIn learning, Watercolor and Crayon for the AI story series, and Caption News for news and controversy posts.
 
@@ -14,7 +14,7 @@
 
 ## Build a film from the style
 
-- Use the style files here. Read the STYLE.md files, then adapt the structure in our own words. The Claude Code plugin is not used here. We do not use Claude Code. The style files are the usable part.
+- Use the style files in the source library (see NOTICE.md). Read the STYLE.md files, then adapt the structure in our own words. The Claude Code plugin is not used here. We do not use Claude Code. The style files are the usable part.
 
 - A film built the plugin way takes about 30 to 60 minutes and substantial tokens. Here, read one STYLE.md, adapt it to 9:16, and build the scene with our own tools.
 

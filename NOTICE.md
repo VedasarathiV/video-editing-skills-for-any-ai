@@ -11,10 +11,10 @@ The methods in this repository are written in the authors' own words. No third-p
 | Video edit kit (method reference) | https://github.com/Mohcen56/ytb-edit-kit | Licence as stated in the source repository |
 | HTML-to-video renderer (tool reference) | https://github.com/heygen-com/hyperframes | Licence as stated in the source repository |
 | YouTube research skills (method reference) | https://github.com/Mohcen56/ytb-research-skills | Licence as stated in the source repository |
-| Launch video shot library (method reference) | https://github.com/Vincentwei1021/video-shotcraft | Licence as stated in the source repository |
+| Launch video shot library (method reference) | https://github.com/Vincentwei1021/video-shotcraft — gallery: https://vincentwei1021.github.io/video-shotcraft/ | Licence as stated in the source repository |
 | Audio analysis library | https://github.com/librosa/librosa | Licence as stated in the source repository |
 | Planning interview method (method reference) | https://github.com/mattpocock/skills | Licence as stated in the source repository |
-| Film style prompts | https://github.com/lemomo-ai/lemo-opuscar | Code: MIT. STYLE.md prompts: CC BY-NC 4.0 |
+| Film style prompts | https://github.com/lemomo-ai/lemo-opuscar — gallery: https://lemomo-ai.github.io/lemo-opuscar/ | Code: MIT. STYLE.md prompts: CC BY-NC 4.0 |
 | Video prompt library A | https://github.com/yihui-dev/awesome-opus5-5-videos | MIT |
 | Video prompt library B | https://github.com/joeseesun/opus-video-prompts | No licence file found in the source repository |
 | Character animation kit (method reference) | https://github.com/JohnHeibel/ClaudeAnimationBase | Licence as stated in the source repository |

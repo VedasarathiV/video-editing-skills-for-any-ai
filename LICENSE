@@ -23,9 +23,9 @@ SOFTWARE.
 ---
 
 Note: this MIT licence covers the original content in this repository — the
-adapted skill files, method skills, helper scripts, docs and logo. Upstream
-works linked or referenced here keep their own licences. In particular:
+adapted skill files, method skills, helper scripts, docs and logo. Third-party
+works referenced in NOTICE.md keep their own licences. In particular:
 lemo-opuscar STYLE.md prompts are CC BY-NC 4.0 (structure only, never copied
 verbatim); joeseesun/opus-video-prompts has no licence file found (structure
 only, never copied verbatim); Clawd is Anthropic's mascot and is never used.
-See the Credits section in README.md.
+See NOTICE.md.

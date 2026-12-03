@@ -2,7 +2,7 @@
 
 ## Pick the shots
 
-- Open the shot library and watch the shots before you pick them. The library holds 124 recipe cards and 150+ shots across 10 categories.
+- Open the shot library at https://vincentwei1021.github.io/video-shotcraft/ and watch the shots before you pick them. The library holds 124 recipe cards and 150+ shots across 10 categories.
 
 - Capture the real product pages first. The brand's own pages, GitHub pages, the real app. Frames are drawn from your own screenshots, never from a video model.
 

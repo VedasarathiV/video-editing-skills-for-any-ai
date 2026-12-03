@@ -1,6 +1,6 @@
 # Film Style Library
 
-**Status here:** Method live here; the 99 style files are in the style library. The plugin is not run (it needs Claude Code).
+**Status here:** Method live here; the 99 style files live in the source library (see NOTICE.md). The plugin is not run (it needs Claude Code).
 
 **Use it for:** The look for AI series episodes, motivational reels and long-form segments.
 
@@ -10,7 +10,7 @@
 
 ## Setup
 
-No install for the method. Read the style index at `styles/README.md`, then read the one STYLE.md you picked.
+No install for the method. Read the style index at https://lemomo-ai.github.io/lemo-opuscar/, then read the one STYLE.md you picked.
 
 ## Licence note
 

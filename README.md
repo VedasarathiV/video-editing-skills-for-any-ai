@@ -48,10 +48,10 @@ The skills work with any brand palette. Set your colours in your brand design fi
 | 1 | [Voiceover Edit Pipeline](01-voiceover-edit-pipeline/) | Voiceover-led edit pipeline: design-system-first, shot lists, storyboard stills, self-check | Pipeline live; render via fallback renderer |
 | 2 | [HTML-to-Video Renderer](02-html-to-video-renderer/) | Write scenes as plain HTML, render to MP4 — the camera for the code timeline | CLI 0.10.10 live; render blocked in sandboxed Chrome, fallback works |
 | 3 | [YouTube Research Studio](03-youtube-research-studio/) | Research what works: outliers, hooks, scripts in the creator's voice (11 skills) | Live; YouTube API key only for channel stats |
-| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Method live; 150 tuned shots in the library; Remotion render blocked, fallback works |
+| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Method live; 150-shot source library — see NOTICE.md; Remotion render blocked, fallback works |
 | 5 | [Beat Sync](05-beat-sync/) | Beat and tempo analysis for music — cut the edit on the beat | Live; librosa 1.0.1 verified |
 | 6 | [Plan Griller](06-plan-griller/) | Relentless interview that sharpens a plan and builds the brand system first; also the English-coaching method | Live, no install |
-| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Method live; 99 style files in the library; plugin not run |
+| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Method live; 99 style files in the source library — see NOTICE.md; plugin not run |
 | 8 | [Video Prompt Library](08-video-prompt-library/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | Live, read-only |
 | 9 | [Hand-Painted Animation Kit](09-hand-painted-animation-kit/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | Kit readable; character render untested |
 | 10 | [3D Scenes](10-3d-scenes/) | 3D scenes, cameras and lights in code, rendered to frames | Live; Three.js r187 verified |

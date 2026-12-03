@@ -12,7 +12,7 @@
 
 - Name the style in plain words before you build it. Write down its colours, its texture, its pace and its one signature move.
 
-- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at `styles/README.md`, then read the one STYLE.md you picked.
+- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at https://lemomo-ai.github.io/lemo-opuscar/, then read the one STYLE.md you picked.
 
 - Adapt every film style from 1920x1080 to 1080x1920 for reels. Change the frame, keep the grammar. Write the new frame size into the style prompt so nothing drifts back to landscape.
 

@@ -31,9 +31,9 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 - Render via the fallback renderer, same localhost block as HyperFrames.
 - Test: test reel and Episode 01 proof clip both follow its shape.
 
-### Film Style Library — PROMPTS LIVE HERE, PLUGIN NOT RUN HERE
+### Film Style Library — METHOD LIVE HERE, PLUGIN NOT RUN HERE
 
-- Style files are readable here. The plugin needs Claude Code, which is not used here.
+- Style files are readable in the source library (see NOTICE.md). The plugin needs Claude Code, which is not used here.
 - Test: an Episode 01 master prompt uses its Whiteboard Explainer style, adapted to 9:16 with the project's brand colours.
 - Fallback: read the STYLE.md, adapt its structure, write the direction in your own words.
 - Watch out: STYLE.md prompts are CC BY-NC 4.0. Never copy one verbatim into commercial work.
@@ -83,9 +83,9 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 - librosa 1.0.1 in a Python venv.
 - Test: beat detection on a 120 BPM click track, detected 117.5 BPM with beats at 0.5 second spacing. Helper script: `scripts/beat_grid.py`.
 
-### Launch Shot Library — SHOT LIBRARY LIVE HERE, REMOTION RENDER BLOCKED
+### Launch Shot Library — METHOD LIVE HERE, REMOTION RENDER BLOCKED
 
-- Gallery and 150 shot recipes readable here. Shot lists work here.
+- Gallery and 150 shot recipes readable at https://vincentwei1021.github.io/video-shotcraft/. Shot lists work here.
 - Remotion render hits the same localhost block as HyperFrames.
 - Fallback: fallback renderer for the shots, real product screenshots for the frames.
 
