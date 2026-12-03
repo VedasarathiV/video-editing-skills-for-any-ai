@@ -1,7 +1,5 @@
 # 3D Physics
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Install path verified here; no physics scene rendered yet.
 
 **Use it for:** Physics shots in launch videos and long-form segments.

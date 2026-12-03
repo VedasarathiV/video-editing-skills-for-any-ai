@@ -1,7 +1,5 @@
 # 3D Scenes
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Live here. Three.js r187 installs and imports; headless render verified.
 
 **Use it for:** 3D scenes for AI series episodes, long-form segments and launch videos.

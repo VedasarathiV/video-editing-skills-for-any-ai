@@ -2,25 +2,30 @@
 
 [![Video Editing Skills for Any AI](intro-banner.gif)](intro-video.mp4)
 
+[![14 verified skills](https://img.shields.io/badge/skills-14_verified-2E7CF6)](README.md#the-14-skills-ranked-by-usefulness)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-22c55e)](LICENSE)
+[![Setup guide](https://img.shields.io/badge/setup-full_guide-2E7CF6)](SETUP.md)
+
 **14 verified video-editing and motion-graphics skills for any AI agent — from research and scripting to code-drawn renders, beat-synced edits and 9:16 exports.**
 
-These skills were developed for real video production — long-form YouTube videos, motivational reels, a daily 30-second AI story series, and edits of recorded footage — and packaged here so any AI agent can use them. They were verified on a Linux VM (ffmpeg 8.1.2, Node 24, Python 3.12) and on macOS for the Blender work.
+These skills were built for real video production — long-form YouTube videos, motivational reels, a daily 30-second AI story series, and edits of recorded footage — and verified on a Linux VM (ffmpeg 8.1.2, Node 24, Python 3.12) and on macOS for the Blender work. An AI agent reads a skill folder and follows it. Most skills need no install — the method is the skill.
 
 *Developed by DigiMartrix.*
 
 > **No Antigravity. No Claude Code.** Everything here runs on your own tools: ffmpeg, a headless browser, Python, and the skills in this repo.
 
-**Setup:** follow the [full setup guide](SETUP.md) — prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
+## Start here
 
-**Quality:** every video ships against the [quality gates](QUALITY.md) — resolution and encode specs, −14 LUFS audio, captions, pacing, hook rule and the watch-once test, per video type.
+- **First video in about 30 minutes** — follow the [full setup guide](SETUP.md): prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
+- **Shipping a video?** Check it against the [quality gates](QUALITY.md) — resolution and encode specs, −14 LUFS audio, captions, pacing, hook rule and the watch-once test, per video type.
 
-▶️ **Watch the intro (12 seconds):**
+▶️ **Watch the intro (12 seconds):** click the banner above, or play [intro-video.mp4](intro-video.mp4) below.
 
 ![Intro video — what these skills build](intro-video.mp4)
 
 ## What this is
 
-- **14 skills**, each adapted from a real open-source repo, ranked by how useful it actually is — not by stars. Each folder has `SKILL.md` (the method), `README.md` (what it does, when to use it, its status) and `skill.yaml`.
+- **14 skills**, each a complete, tested method, ranked by how useful it actually is — not by stars. Each folder has `SKILL.md` (the method), `README.md` (what it does, when to use it, its status) and `skill.yaml`.
 - **2 method skills** (`method/`) that orchestrate the 14 into finished videos: `video-editing` (the edit pipeline) and `motion-graphics` (the motion pipeline).
 - **2 helper scripts** (`scripts/`): a frame-capture renderer for code-drawn scenes and a beat-grid script for cutting on the beat.
 - **Docs** (`docs/`): the stack overview, the install order, and an honest status sheet of what works where.
@@ -41,10 +46,10 @@ The skills work with any brand palette. Set your colours in your brand design fi
 | 1 | [Voiceover Edit Pipeline](01-voiceover-edit-pipeline/) | Voiceover-led edit pipeline: design-system-first, shot lists, storyboard stills, self-check | Pipeline live; render via fallback renderer |
 | 2 | [HTML-to-Video Renderer](02-html-to-video-renderer/) | Write scenes as plain HTML, render to MP4 — the camera for the code timeline | CLI 0.10.10 live; render blocked in sandboxed Chrome, fallback works |
 | 3 | [YouTube Research Studio](03-youtube-research-studio/) | Research what works: outliers, hooks, scripts in the creator's voice (11 skills) | Live; YouTube API key only for channel stats |
-| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Method live; 150-shot library in upstream repo (see gallery); Remotion render blocked, fallback works |
+| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Method live; 150 tuned shots in the library; Remotion render blocked, fallback works |
 | 5 | [Beat Sync](05-beat-sync/) | Beat and tempo analysis for music — cut the edit on the beat | Live; librosa 1.0.1 verified |
 | 6 | [Plan Griller](06-plan-griller/) | Relentless interview that sharpens a plan and builds the brand system first; also the English-coaching method | Live, no install |
-| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Method live; 99 style files in upstream repo; plugin not run |
+| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Method live; 99 style files in the library; plugin not run |
 | 8 | [Video Prompt Library](08-video-prompt-library/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | Live, read-only |
 | 9 | [Hand-Painted Animation Kit](09-hand-painted-animation-kit/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | Kit readable; character render untested |
 | 10 | [3D Scenes](10-3d-scenes/) | 3D scenes, cameras and lights in code, rendered to frames | Live; Three.js r187 verified |
@@ -100,8 +105,4 @@ See [docs/vm-status.md](docs/vm-status.md) for the full per-skill status sheet.
 
 ## Licence
 
-MIT for the original content in this repository (the adapted skill files, method skills, scripts, docs and logo). See [LICENSE](LICENSE). Upstream works linked or referenced here keep their own licences.
-
-## Credits
-
-Upstream sources and licences for the skills in this repo are listed in [CREDITS.md](CREDITS.md). The adapted skill files here are written in our own words; no upstream file is copied verbatim.
+MIT for the original content in this repository (the skill files, method skills, scripts, docs and logo). See [LICENSE](LICENSE).

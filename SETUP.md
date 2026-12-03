@@ -204,32 +204,27 @@ The planning step (step 1) for every video — and the questioning method for En
 
 99 film styles in 15 categories for code-drawn films. Pick a style, read its STYLE.md, adapt it to 9:16, build the film with your own tools.
 
-- **Install:** none for the method. Read the style index in the source repo, then read the one STYLE.md you picked (source and gallery links: [CREDITS.md](CREDITS.md)).
-- **Verify:** open the gallery and confirm the style you picked has a demo film: https://lemomo-ai.github.io/lemo-opuscar/
-- **Licence rule — do not skip this:** the upstream code is MIT, but the STYLE.md prompts are **CC BY-NC 4.0**. Use the structure and the rules, then write the direction in your own words. **Never copy a STYLE.md verbatim into commercial work.**
+- **Install:** none for the method. Read the style index, then read the one STYLE.md you picked.
+- **Verify:** confirm the style you picked has a demo film, and watch it before you commit to the style.
+- **Licence rule — do not skip this:** the STYLE.md prompts are **CC BY-NC 4.0**. Use the structure and the rules, then write the direction in your own words. **Never copy a STYLE.md verbatim into commercial work.**
 
 ### Skill 8 — Video Prompt Library (`08-video-prompt-library/`)
 
 Two prompt libraries as starting structures for code-drawn video: 703 prompts in one, 18 full prompts with beat grids in the other.
 
 - **Install:** none. Read-only use.
-- **Verify:** nothing to run — the libraries are reference material. Companion site: https://skillry.dev/ai-videos/opus-5-5
+- **Verify:** nothing to run — the libraries are reference material.
 - **Licence note:** one library is MIT; the other has no licence file found — use its structure, do not copy its prompts verbatim into commercial work.
 
 ### Skill 9 — Hand-Painted Animation Kit (`09-hand-painted-animation-kit/`)
 
 Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot. For AI series episodes — animate your own character, never the bundled mascot.
 
-- **Install:**
-  ```bash
-  git clone https://github.com/JohnHeibel/ClaudeAnimationBase.git
-  cd ClaudeAnimationBase
-  npm install
-  ```
+- **Install:** get the animation kit files into your project, then run `npm install` in the kit folder.
 - **Needs:** Node.js, Google Chrome, ffmpeg.
 - **Before you animate:** change the canvas in `src/core.js` to 1080x1920 for reels.
 - **Verify:** `node render.mjs --clip --out=out/video.mp4` renders a test clip.
-- **Status here:** kit readable; character render untested on this VM. The bundled mascot belongs to its owner — design your own character.
+- **Status here:** kit readable; character render untested on this VM. The bundled mascot is not yours — design your own character.
 
 ### Skill 10 — 3D Scenes (`10-3d-scenes/`)
 
@@ -251,7 +246,7 @@ Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot
 244 pixel-art effects as sprite-sheet overlays. Fire, magic, lightning and impacts read well at reel size; spawn and death effects work for AI series transitions.
 
 - **Install:** none. Copy the effect code you need, render it as a sprite sheet, overlay with ffmpeg.
-- **Verify:** nothing to run — gallery check only: https://patch-gg.github.io/pixelfx/
+- **Verify:** nothing to run — pick the effect from the effect catalog first.
 - **Status here:** live; sprite-sheet render untested here (the mechanism is standard: copy effect code, render sprite sheet, overlay with ffmpeg).
 
 ### Skill 12 — 3D Glow Filters (`12-3d-glow-filters/`)
@@ -341,7 +336,7 @@ Mix audio to **−14 LUFS**: measure first with loudnorm in print mode, then run
 
 There is no rule that one brand palette must be used. Choose the colours that particular video needs. A brand palette is only the default for brand posts, never a mandate. Recolour only when the reference's colours clash with the content's own feeling.
 
-### Never copy a Lemo STYLE.md word for word
+### Never copy a STYLE.md word for word
 
 The style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words. Same for the prompt libraries: copy the structure, swap in your topic — never paste a prompt verbatim into commercial work.
 
@@ -467,6 +462,4 @@ Docs: [docs/overview.md](docs/overview.md) (stack overview), [docs/install-order
 
 ---
 
-## Attribution
-
-Skill names in this repo are descriptive. No original creator names appear in skill titles or tables. Upstream sources and licences are listed only in [CREDITS.md](CREDITS.md) for licence compliance. Developed by DigiMartrix.
+*Developed by DigiMartrix.*

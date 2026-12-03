@@ -22,10 +22,6 @@
 
 - Cuts landing on bar starts, no cut drifting off the beat by the end of the track, and the first four beats checked by ear before the full cut — then the edit passes the [quality gates](../QUALITY.md) for pacing and audio.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When the track is a simple click or metronome, read the tempo from the file name instead of analysing it.

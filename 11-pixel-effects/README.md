@@ -1,7 +1,5 @@
 # Pixel Effects
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Live here; sprite-sheet render untested (mechanism is standard: copy effect code, render sprite sheet, overlay with ffmpeg).
 
 **Use it for:** Effect accents for motivational reels and AI series episodes.
@@ -12,7 +10,7 @@
 
 ## Setup
 
-No install. Copy the effect code you need, render it as a sprite sheet, overlay with ffmpeg. Gallery and catalog: see CREDITS.md for the source repo.
+No install. Copy the effect code you need, render it as a sprite sheet, overlay with ffmpeg.
 
 ## Licence note
 

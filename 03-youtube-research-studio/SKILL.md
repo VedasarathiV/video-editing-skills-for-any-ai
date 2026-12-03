@@ -42,10 +42,6 @@
 
 - Skip the Canva plugin parts. Use Canva for the "YouTube ideas" table, or local markdown files instead.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When you already know the topic cold, skip the research and go straight to the hook.

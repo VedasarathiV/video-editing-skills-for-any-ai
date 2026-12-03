@@ -1,7 +1,5 @@
 # 3D Glow Filters
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Install path verified here; no graded scene rendered yet.
 
 **Use it for:** The filmed look on 3D scenes for launch videos, AI series episodes and long-form segments.

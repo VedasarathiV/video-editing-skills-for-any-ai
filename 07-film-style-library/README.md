@@ -1,8 +1,6 @@
 # Film Style Library
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
-**Status here:** Method live here; the 99 style files live in the upstream repo — read them from the gallery. The plugin is not run (it needs Claude Code).
+**Status here:** Method live here; the 99 style files are in the style library. The plugin is not run (it needs Claude Code).
 
 **Use it for:** The look for AI series episodes, motivational reels and long-form segments.
 
@@ -12,7 +10,7 @@
 
 ## Setup
 
-No install for the method. Read the style index at `styles/README.md` in the source repo, then read the one STYLE.md you picked. (Source and gallery links: CREDITS.md.)
+No install for the method. Read the style index at `styles/README.md`, then read the one STYLE.md you picked.
 
 ## Licence note
 

@@ -1,7 +1,5 @@
 # Plan Griller
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Live here, no install needed.
 
 **Use it for:** The planning step (step 1) for every video — and the questioning method for English communication coaching.

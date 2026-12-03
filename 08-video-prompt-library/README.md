@@ -1,7 +1,5 @@
 # Video Prompt Library
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Live here, read-only use, no install needed.
 
 **Use it for:** The prompt step for all four jobs.
@@ -12,10 +10,10 @@ Two prompt libraries as starting structures for code-drawn video: 703 prompts ac
 
 ## Setup
 
-No install. Read the prompts from the repos. Companion site: https://skillry.dev/ai-videos/opus-5-5
+No install. Read the prompts from the two libraries.
 
 ## Licence note
 
-awesome-opus5-5-videos is MIT. opus-video-prompts has no licence file found — use its structure, do not copy its prompts verbatim into commercial work.
+One library is MIT. The other has no licence file found — use its structure, do not copy its prompts verbatim into commercial work.
 
 See `SKILL.md` in this folder for the full method.

@@ -1,7 +1,5 @@
 # YouTube Research Studio
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Live here; channel stats need a free YouTube API key, hooks and scripts work without it.
 
 **Use it for:** The research step before any video. Long-form first, then all four jobs.

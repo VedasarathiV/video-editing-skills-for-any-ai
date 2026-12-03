@@ -22,10 +22,6 @@
 
 - Keep every scene in the content's palette. The default brand palette is black, blue, red and orange with pixel-square accents — use it for brand posts, other colours when the content needs them.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When the shot does not need CGI-grade 3D, build it with the Three.js skill instead. It renders on this VM.

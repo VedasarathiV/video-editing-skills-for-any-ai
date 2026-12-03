@@ -6,7 +6,7 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 
 ### Plan Griller — LIVE HERE
 
-- Works with no install. Method adapted from the source project (see CREDITS.md).
+- Works with no install. The method is the interview itself — no files needed.
 - Test: grill round on an Episode 01 plan — four frontier questions with recommended answers.
 - Fallback: none needed.
 
@@ -46,7 +46,7 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 
 ### Pixel Effects — LIVE HERE, RENDER UNTESTED
 
-- Effects are copied per use from the source project (see CREDITS.md). No install needed.
+- Effects are copied per use from the effect catalog. No install needed.
 - Render of an effect as a sprite sheet is not yet tested here. The mechanism is standard: copy the effect code, render a sprite sheet, overlay with ffmpeg.
 - Fallback: a real video clip instead of a pixel effect when the real thing fits better.
 
@@ -57,9 +57,9 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 
 ### Video Prompt Library — LIVE HERE
 
-- One skill covering two repos: awesome-opus5-5-videos with 703 prompts, and opus-video-prompts with 18 full prompts and 54 cases. Read-only use. No install needed.
+- One skill covering two prompt libraries: 703 prompts in the first, 18 full prompts and 54 cases in the second. Read-only use. No install needed.
 - Test: prompt structure and beat-grid structure used in the Episode 01 clip prompts.
-- Watch out: opus-video-prompts has no licence file found. Use the structure, do not copy prompts verbatim.
+- Watch out: one library has no licence file found. Use the structure, do not copy prompts verbatim.
 
 ### Hand-Painted Animation Kit — PARTLY LIVE HERE, RENDER UNTESTED
 

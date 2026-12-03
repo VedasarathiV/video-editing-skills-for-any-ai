@@ -27,7 +27,6 @@
 ## Websites
 
 - [Three.js docs](https://threejs.org/docs/) for the API, examples and the manual.
-- Upstream source for this skill is listed in [CREDITS.md](../CREDITS.md) at the repo root.
 
 ## Alternatives for better results
 

@@ -1,7 +1,5 @@
 # Voiceover Edit Pipeline
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Pipeline live here; renders go through the fallback renderer (`scripts/render_frames.js`) where HyperFrames is blocked.
 
 **Use it for:** The edit step for all four video jobs.

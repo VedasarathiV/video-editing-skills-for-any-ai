@@ -20,10 +20,6 @@
 
 - A subtle grade — brand colours still read after Bloom, one effect added at a time with the still checked after each — then the scene passes the [quality gates](../QUALITY.md).
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When the scene is flat colour with no light source, skip Bloom. It needs light to glow.

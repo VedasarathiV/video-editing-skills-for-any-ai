@@ -20,10 +20,6 @@
 
 - Set the viewport to 1080x1920 for reels and 1920x1080 for long-form. Render at 30 fps unless the brief says otherwise.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When the shot does not need real physics, fake the motion with a simple time-driven animation instead.

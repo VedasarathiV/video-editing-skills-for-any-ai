@@ -34,10 +34,6 @@
 
 - Point HyperFrames at your headless Chrome with `HYPERFRAMES_BROWSER_PATH=<path-to-chrome>`. If your environment blocks Chromium downloads, point it at a Chrome you already have.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When a scene needs real 3D, build it with the Three.js skill and cut it in as a shot.

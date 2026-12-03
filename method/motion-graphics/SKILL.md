@@ -12,11 +12,11 @@
 
 - Name the style in plain words before you build it. Write down its colours, its texture, its pace and its one signature move.
 
-- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at `styles/README.md` in the upstream repo (link in CREDITS.md), then read the one STYLE.md you picked.
+- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at `styles/README.md`, then read the one STYLE.md you picked.
 
-- Adapt every Lemo style from 1920x1080 to 1080x1920 for reels. Change the frame, keep the grammar. Write the new frame size into the style prompt so nothing drifts back to landscape.
+- Adapt every film style from 1920x1080 to 1080x1920 for reels. Change the frame, keep the grammar. Write the new frame size into the style prompt so nothing drifts back to landscape.
 
-- Never copy a Lemo STYLE.md word for word into commercial work. Its style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words for your brand.
+- Never copy a STYLE.md word for word into commercial work. Its style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words for your brand.
 
 - Take prompts from the video-prompt-library skill when you need a starting point. It holds 703 prompts in one repo and 18 full prompts with beat grids in the other. Copy the structure, swap in your topic, your brand and your colours.
 
@@ -54,9 +54,9 @@
 
 - Add pixel-art accents with pixel-effects. Pick an effect from its catalog, render it as a sprite sheet, and overlay it with ffmpeg. Fire, magic, lightning and impacts all read well at reel size.
 
-- Use the hand-painted animation kit for hand-painted characters. Clone the source (see CREDITS.md), read ANIMATION_GUIDE.md first, design your own character, and change the canvas in src/core.js to 1080x1920 before you animate. Never use the kit's mascot character for your own brand's work.
+- Use the hand-painted animation kit for hand-painted characters. Open the kit, read ANIMATION_GUIDE.md first, design your own character, and change the canvas in src/core.js to 1080x1920 before you animate. Never use the kit's mascot character for your own brand's work.
 
-- Use launch-shot-library for launch videos. Capture the real product pages, pick shots from its 150 shot library, storyboard the film, and animate with Remotion. Its gallery shows every shot before you commit.
+- Use launch-shot-library for launch videos. Capture the real product pages, pick shots from its 150 shot library, storyboard the film, and animate with Remotion.
 
 ## Render the video
 
@@ -103,10 +103,6 @@
 - Use the voiceover-edit-pipeline shape for long videos. Design system first, then voiceover, then word timings, then shots, then storyboard stills, then render, then self-check.
 
 - Use youtube-research-studio before you write a long script. Find the outlier videos in the niche, pull their hooks and structures, and write the script in the user's own voice.
-
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../../CREDITS.md) at the repo root.
 
 ## Alternatives for better results
 

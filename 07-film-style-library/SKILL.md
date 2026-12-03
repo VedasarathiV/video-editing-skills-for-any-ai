@@ -2,7 +2,7 @@
 
 ## Pick a film style
 
-- Open the style index at `styles/README.md` in the upstream repo (link in CREDITS.md) and pick one of the 99 film styles in 15 categories. Read its STYLE.md before you use it.
+- Open the style index at `styles/README.md` and pick one of the 99 film styles in 15 categories. Read its STYLE.md before you use it.
 
 - Use Whiteboard Explainer for LinkedIn learning, Watercolor and Crayon for the AI story series, and Caption News for news and controversy posts.
 
@@ -14,7 +14,7 @@
 
 ## Build a film from the style
 
-- Use the style files from the upstream repo here. Clone the repo or read the STYLE.md files from the gallery, then adapt the structure in our own words. The Claude Code plugin is not used here. We do not use Claude Code. The style files are the usable part.
+- Use the style files here. Read the STYLE.md files, then adapt the structure in our own words. The Claude Code plugin is not used here. We do not use Claude Code. The style files are the usable part.
 
 - A film built the plugin way takes about 30 to 60 minutes and substantial tokens. Here, read one STYLE.md, adapt it to 9:16, and build the scene with our own tools.
 
@@ -26,12 +26,8 @@
 
 - A film adapted to 9:16 with the direction written in your own words (never a copied STYLE.md), the demo film watched before committing, and the film passing the [quality gates](../QUALITY.md) — it must not read as a copied template.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
-- When no Lemo style fits the brief, build the look from a prompt pack instead and keep the Lemo structure.
+- When no film style fits the brief, build the look from a prompt pack instead and keep the same structure.
 
 - When a style feels generic, add one real detail from the user's own work before you add any effect.

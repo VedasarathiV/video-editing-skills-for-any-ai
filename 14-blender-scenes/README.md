@@ -1,7 +1,5 @@
 # Blender Scenes
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Mac only. Cannot run on a headless VM — no Blender, no display.
 
 **Use it for:** CGI-grade 3D for launch videos and long-form hero shots, on a desktop with Blender.

@@ -22,10 +22,6 @@
 
 - A character that stays consistent across episodes, canvas at 1080x1920, brush-wipe transitions, no mascot character — and the episode passes the [quality gates](../QUALITY.md).
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When a painted character is too slow to render, use a Film Style Library style for the same episode instead.

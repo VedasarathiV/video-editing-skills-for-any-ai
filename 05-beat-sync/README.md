@@ -1,7 +1,5 @@
 # Beat Sync
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Live here. librosa 1.0.1 verified; beat detection tested on a 120 BPM click track (detected 117.5 BPM, beats at 0.5 s spacing).
 
 **Use it for:** Any video with music, all four jobs.

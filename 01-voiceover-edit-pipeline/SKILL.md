@@ -48,10 +48,6 @@
 
 - Save every note as a dated rule in the brand design file. A dated rule stops the same mistake from coming back.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When the video is a short reel, skip the storyboard stills and cut straight from the shot list.

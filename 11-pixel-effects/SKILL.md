@@ -2,7 +2,7 @@
 
 ## Pick an effect
 
-- Open the effect gallery (link in CREDITS.md) and watch the effect before you use it. Pick from the effect catalog in the gallery.
+- Open the effect catalog and watch the effect before you use it. Pick from the catalog.
 
 - Use fire, magic, lightning and impacts for motivational reels. Use spawn and death effects for AI series transitions.
 
@@ -10,7 +10,7 @@
 
 ## Render and overlay
 
-- Copy the effect code from the repo. Each effect is a small piece of code. Render it as a sprite sheet for the frames you need.
+- Copy the effect code you need. Each effect is a small piece of code. Render it as a sprite sheet for the frames you need.
 
 - Overlay the sprite sheet with ffmpeg. Keep the effect under the captions and the logo bug, never over them.
 
@@ -21,10 +21,6 @@
 ## Good output looks like
 
 - An effect that reads at phone size, stays under the captions and the logo bug, and matches the content's palette — then the reel passes the [quality gates](../QUALITY.md).
-
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
 
 ## Alternatives for better results
 

@@ -53,9 +53,9 @@ Test-edit a video end to end: design system, voiceover, shot list, storyboard st
 | launch-shot-library | No install for the library. Node, ffmpeg, ffprobe, headless Chrome for page capture. |
 | beat-sync | `pip install librosa` (own venv recommended). Helper: `scripts/beat_grid.py`. |
 | plan-griller | No install. |
-| film-style-library | No install for the method. Read STYLE.md files from the source repo (see CREDITS.md). |
-| video-prompt-library | No install. Read the prompts from the source libraries (see CREDITS.md). |
-| hand-painted-animation-kit | `git clone`, `npm install`. Node.js, Chrome, ffmpeg. Change the canvas to 1080x1920. |
+| film-style-library | No install for the method. Read the STYLE.md of the style you picked. |
+| video-prompt-library | No install. Read the prompts from the two prompt libraries. |
+| hand-painted-animation-kit | `npm install` in the animation kit folder. Node.js, Chrome, ffmpeg. Change the canvas to 1080x1920. |
 | 3d-scenes | `npm install three`. Render with the fallback renderer. |
 | pixel-effects | No install. Copy the effect code you need. |
 | 3d-glow-filters | `npm install @react-three/postprocessing` alongside a Three.js scene. |

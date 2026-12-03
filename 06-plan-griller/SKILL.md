@@ -54,10 +54,6 @@
 
 - End each coaching round with one thing they did well and one thing to fix next time. Keep it short.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When the user is in a hurry, grill only the frontier that blocks the next hour of work. Skip the rest and come back to it later.

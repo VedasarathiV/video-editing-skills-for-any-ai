@@ -1,7 +1,5 @@
 # Hand-Painted Animation Kit
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** Kit readable here; character render untested, canvas must change to 1080x1920.
 
 **Use it for:** AI series episodes — the hand-painted mascot and characters.

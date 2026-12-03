@@ -1,7 +1,5 @@
 # HTML-to-Video Renderer
 
-**Source:** See [CREDITS.md](../CREDITS.md) for the upstream source of this skill.
-
 **Status here:** CLI 0.10.10 live here; render blocked in sandboxed Chrome (localhost block) — the fallback renderer in `scripts/` works instead.
 
 **Use it for:** The render step for all four video jobs. The camera for the code timeline.

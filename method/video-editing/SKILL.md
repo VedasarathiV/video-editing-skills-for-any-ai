@@ -106,10 +106,6 @@
 
 - Check the finished video against the script word by word. Fix any shot that does not match what is being said.
 
-## Websites
-
-- Upstream sources for this skill are listed in [CREDITS.md](../../CREDITS.md) at the repo root.
-
 ## Alternatives for better results
 
 - When a scene needs real 3D, build it with the motion-graphics skill instead of faking depth with zooms.
