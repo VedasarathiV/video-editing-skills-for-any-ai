@@ -4,7 +4,7 @@
 
 ## Pick the look first
 
-- Start from a reference, never from a blank prompt. Pick a Pinterest still, a reel, or a Lemo-Opuscar style whose picture matches the feeling you want.
+- Start from a reference, never from a blank prompt. Pick a Pinterest still, a reel, or a Film Style Library style whose picture matches the feeling you want.
 
 - Go to Pinterest yourself and take what you need: photos, video templates, footages. Use a free Pinterest downloader site (FetchPins, TapDL, PinFlik, Seekin, DownloadPins — all free, no login): copy the pin link, paste it in, download the MP4. DownloadPins can also pull a whole public board as a ZIP. HARD RULE: never use a downloaded Pinterest video as-is. Always reverse-engineer its visual DNA and rebuild the motion graphics from scratch in your own words and style. Using the reference directly is NOT the correct way.
 
@@ -12,19 +12,19 @@
 
 - Name the style in plain words before you build it. Write down its colours, its texture, its pace and its one signature move.
 
-- Use Lemo-Opuscar as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at styles/README.md, then read the one STYLE.md you picked.
+- Use Film Style Library as the style library. It holds 99 film styles in 15 categories, each with a STYLE.md directing prompt and a demo film. Read the style index at styles/README.md, then read the one STYLE.md you picked.
 
 - Adapt every Lemo style from 1920x1080 to 1080x1920 for reels. Change the frame, keep the grammar. Write the new frame size into the style prompt so nothing drifts back to landscape.
 
 - Never copy a Lemo STYLE.md word for word into commercial work. Its style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words for DigiMartrix.
 
-- Take prompts from the prompt-packs skill when you need a starting point. It holds 703 prompts in one repo and 18 full prompts with beat grids in the other. Copy the structure, swap in your topic, your brand and your colours.
+- Take prompts from the video-prompt-library skill when you need a starting point. It holds 703 prompts in one repo and 18 full prompts with beat grids in the other. Copy the structure, swap in your topic, your brand and your colours.
 
 ## Which look per video type
 
-- AI story series: character animation (Claude Animation Base), NOT Pinterest motion-graphics templates. The series has its own characters and story — animate them, don't dress it in template motion graphics.
+- AI story series: character animation (Hand-Painted Animation Kit), NOT Pinterest motion-graphics templates. The series has its own characters and story — animate them, don't dress it in template motion graphics.
 - Motivational reels: motivational-style motion graphics (kinetic typography, bold statements). He shows the references for these.
-- Long-form YouTube: ytb-research skill first (outlier hooks/structures), then ytb-edit-kit.
+- Long-form YouTube: youtube-research-studio skill first (outlier hooks/structures), then voiceover-edit-pipeline.
 - His recorded personal videos: video-editing skill (trim, hook-first, captions, 9:16 crop, audio cleanup, music).
 - Pinterest motion-graphics references are for tech/educational content and general reels, not for the AI series.
 
@@ -38,7 +38,7 @@
 
 - Run three to four prompt iterations on the first output. Three to four prompts usually give the better output, not one.
 
-- Study a reference reel with the ytb-research study skill before you write beats. Pull its hook, its structure and its pacing, then write your own version. Never lift its shots or its words.
+- Study a reference reel with the youtube-research-studio study skill before you write beats. Pull its hook, its structure and its pacing, then write your own version. Never lift its shots or its words.
 
 - Grade every hook with the hook-machine idea. The hook must name the payoff in the first 2 seconds and earn the next beat.
 
@@ -48,15 +48,15 @@
 
 - Use Three.js for 3D scenes. Install it with `npm install three`, build the scene, the camera and the lights, and render frames with the fallback renderer at `scripts/render_frames.js`.
 
-- Add physics with React Three Rapier when things should fall, collide or stack. Install `@react-three/fiber` and `@react-three/rapier` and keep the physics in the same scene as the render.
+- Add physics with 3D Physics when things should fall, collide or stack. Install `@react-three/fiber` and `@react-three/rapier` and keep the physics in the same scene as the render.
 
-- Add the filmed look with React Postprocessing. Install `@react-three/postprocessing` and use Bloom for glow, Vignette for focus and Noise for grain. Keep the grade subtle so the brand stays readable.
+- Add the filmed look with 3D Glow Filters. Install `@react-three/postprocessing` and use Bloom for glow, Vignette for focus and Noise for grain. Keep the grade subtle so the brand stays readable.
 
-- Add pixel-art accents with pixelfx. Pick an effect from its catalog, render it as a sprite sheet, and overlay it with ffmpeg. Fire, magic, lightning and impacts all read well at reel size.
+- Add pixel-art accents with pixel-effects. Pick an effect from its catalog, render it as a sprite sheet, and overlay it with ffmpeg. Fire, magic, lightning and impacts all read well at reel size.
 
-- Use Claude Animation Base for hand-painted characters. Clone it, read ANIMATION_GUIDE.md first, design your own character, and change the canvas in src/core.js to 1080x1920 before you animate. Never use Clawd himself for DigiMartrix work. He belongs to Anthropic.
+- Use the hand-painted animation kit for hand-painted characters. Clone the source (see CREDITS.md), read ANIMATION_GUIDE.md first, design your own character, and change the canvas in src/core.js to 1080x1920 before you animate. Never use the kit's mascot character for your own brand's work.
 
-- Use video-shotcraft for launch videos. Capture the real product pages, pick shots from its 150 shot library, storyboard the film, and animate with Remotion. Its gallery shows every shot before you commit.
+- Use launch-shot-library for launch videos. Capture the real product pages, pick shots from its 150 shot library, storyboard the film, and animate with Remotion. Its gallery shows every shot before you commit.
 
 ## Render the video
 
@@ -90,7 +90,7 @@
 
 ## Use 3D where it earns its place
 
-- Reach for Blender only when the shot needs CGI-grade 3D that code cannot draw. MCP for Blender lets an agent drive Blender, but it needs Blender and uv on a real desktop.
+- Reach for Blender only when the shot needs CGI-grade 3D that code cannot draw. Blender Scenes lets an agent drive Blender, but it needs Blender and uv on a real desktop.
 
 - Run Blender work on a real desktop with Blender installed, never on a headless VM. A headless VM has no Blender and no display. Keep the Blender scenes and the rendered frames in the project folder so the edit can use them.
 
@@ -100,21 +100,13 @@
 
 - Build long-form videos from the same beats, only more of them. A 10 minute video is about 150 beats. Group them into chapters and give each chapter its own mini hook.
 
-- Use the ytb-edit-kit shape for long videos. Design system first, then voiceover, then word timings, then shots, then storyboard stills, then render, then self-check.
+- Use the voiceover-edit-pipeline shape for long videos. Design system first, then voiceover, then word timings, then shots, then storyboard stills, then render, then self-check.
 
-- Use ytb-research before you write a long script. Find the outlier videos in the niche, pull their hooks and structures, and write the script in the user's own voice.
+- Use youtube-research-studio before you write a long script. Find the outlier videos in the niche, pull their hooks and structures, and write the script in the user's own voice.
 
 ## Websites
 
-- [Lemo-Opuscar gallery](https://lemomo-ai.github.io/lemo-opuscar/) for browsing all 99 styles with demos.
-
-- [video-shotcraft gallery](https://vincentwei1021.github.io/video-shotcraft/) for the 150 shot recipes with live previews.
-
-- [HyperFrames docs](https://hyperframes.heygen.com/introduction) for the HTML to MP4 engine.
-
-- [pixelfx gallery](https://patch-gg.github.io/pixelfx/) for the 244 pixel-art effects with live playback.
-
-- [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) and [opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) for prompt sources.
+- Upstream sources for this skill are listed in [CREDITS.md](../../CREDITS.md) at the repo root.
 
 ## Alternatives for better results
 

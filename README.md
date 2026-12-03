@@ -26,46 +26,48 @@ The skills were written for the DigiMartrix brand (black background, blue D and 
 
 ## The 14 skills (ranked by usefulness)
 
-| # | Skill | What it does | Upstream | Status here |
-|---|-------|--------------|----------|-------------|
-| 1 | [ytb-edit-kit](01-ytb-edit-kit/) | Voiceover-led edit pipeline: design-system-first, shot lists, storyboard stills, self-check | [Mohcen56/ytb-edit-kit](https://github.com/Mohcen56/ytb-edit-kit) | Pipeline live; render via fallback renderer |
-| 2 | [hyperframes](02-hyperframes/) | Write scenes as plain HTML, render to MP4 — the camera for the code timeline | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | CLI 0.10.10 live; render blocked in sandboxed Chrome, fallback works |
-| 3 | [ytb-research](03-ytb-research/) | Research what works: outliers, hooks, scripts in the creator's voice (11 skills) | [Mohcen56/ytb-research-skills](https://github.com/Mohcen56/ytb-research-skills) | Live; YouTube API key only for channel stats |
-| 4 | [video-shotcraft](04-video-shotcraft/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Shot library live; Remotion render blocked, fallback works |
-| 5 | [librosa](05-librosa/) | Beat and tempo analysis for music — cut the edit on the beat | [librosa/librosa](https://github.com/librosa/librosa) | Live; librosa 1.0.1 verified |
-| 6 | [grill-me](06-grill-me/) | Relentless interview that sharpens a plan and builds the brand system first; also the English-coaching method | [mattpocock/skills](https://github.com/mattpocock/skills) | Live, no install |
-| 7 | [lemo-opuscar](07-lemo-opuscar/) | 99 film styles in 15 categories for code-drawn films | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Style files live; plugin not run |
-| 8 | [prompt-packs](08-prompt-packs/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) · [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | Live, read-only |
-| 9 | [claude-animation-base](09-claude-animation-base/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | Kit readable; character render untested |
-| 10 | [threejs](10-threejs/) | 3D scenes, cameras and lights in code, rendered to frames | [mrdoob/three.js](https://github.com/mrdoob/three.js) | Live; three r187 verified |
-| 11 | [pixelfx](11-pixelfx/) | 244 pixel-art effects as sprite-sheet overlays | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | Live; sprite-sheet render untested |
-| 12 | [react-postprocessing](12-react-postprocessing/) | Glow, bloom, vignette and film grain on Three.js scenes | [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing) | Install path verified; no graded scene rendered yet |
-| 13 | [react-three-rapier](13-react-three-rapier/) | Rapier physics in Three.js scenes: falling objects, collisions, dominoes | [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) | Install path verified; no physics scene rendered yet |
-| 14 | [mcp-for-blender](14-mcp-for-blender/) | Drive Blender from an agent for CGI-grade 3D scenes | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Mac only — cannot run on a headless VM |
+## The 14 skills (ranked by usefulness)
 
-The top 4 run the whole pipeline: research what to make (`ytb-research`), write the code timeline, render it (`hyperframes`), edit it (`ytb-edit-kit`), with launch shots from `video-shotcraft`. Everything else is a library, an accent, or a special case. See [docs/overview.md](docs/overview.md).
+| # | Skill | What it does | Status |
+|---|-------|--------------|--------|
+| 1 | [Voiceover Edit Pipeline](01-voiceover-edit-pipeline/) | Voiceover-led edit pipeline: design-system-first, shot lists, storyboard stills, self-check | Pipeline live; render via fallback renderer |
+| 2 | [HTML-to-Video Renderer](02-html-to-video-renderer/) | Write scenes as plain HTML, render to MP4 — the camera for the code timeline | CLI 0.10.10 live; render blocked in sandboxed Chrome, fallback works |
+| 3 | [YouTube Research Studio](03-youtube-research-studio/) | Research what works: outliers, hooks, scripts in the creator's voice (11 skills) | Live; YouTube API key only for channel stats |
+| 4 | [Launch Shot Library](04-launch-shot-library/) | 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4 | Shot library live; Remotion render blocked, fallback works |
+| 5 | [Beat Sync](05-beat-sync/) | Beat and tempo analysis for music — cut the edit on the beat | Live; librosa 1.0.1 verified |
+| 6 | [Plan Griller](06-plan-griller/) | Relentless interview that sharpens a plan and builds the brand system first; also the English-coaching method | Live, no install |
+| 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Style files live; plugin not run |
+| 8 | [Video Prompt Library](08-video-prompt-library/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | Live, read-only |
+| 9 | [Hand-Painted Animation Kit](09-hand-painted-animation-kit/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | Kit readable; character render untested |
+| 10 | [3D Scenes](10-3d-scenes/) | 3D scenes, cameras and lights in code, rendered to frames | Live; Three.js r187 verified |
+| 11 | [Pixel Effects](11-pixel-effects/) | 244 pixel-art effects as sprite-sheet overlays | Live; sprite-sheet render untested |
+| 12 | [3D Glow Filters](12-3d-glow-filters/) | Glow, bloom, vignette and film grain on Three.js scenes | Install path verified; no graded scene rendered yet |
+| 13 | [3D Physics](13-3d-physics/) | Rapier physics in Three.js scenes: falling objects, collisions, dominoes | Install path verified; no physics scene rendered yet |
+| 14 | [Blender Scenes](14-blender-scenes/) | Drive Blender from an agent for CGI-grade 3D scenes | Mac only — cannot run on a headless VM |
+
+The top 4 run the whole pipeline: research what to make (`youtube-research-studio`), write the code timeline, render it (`html-to-video-renderer`), edit it (`voiceover-edit-pipeline`), with launch shots from `launch-shot-library`. Everything else is a library, an accent, or a special case. See [docs/overview.md](docs/overview.md).
 
 ## Install order
 
 From the source workflow, in this order:
 
-1. **Grill Me first.** It builds the brand system (guidelines + palette). Every video after it follows the brand without new decisions.
+1. **Plan Griller first.** It builds the brand system (guidelines + palette). Every video after it follows the brand without new decisions.
 2. **YouTube research.** Research what works before you make anything.
-3. **HyperFrames.** The motion-graphics and animation engine.
+3. **HTML-to-Video Renderer.** The motion-graphics and animation engine.
 4. **Video-editing skill.** Test-edit a video end to end.
 
 Full requirements and per-skill setup: [docs/install-order.md](docs/install-order.md).
 
 ## How to use a skill
 
-Each skill folder is self-contained. An AI agent reads the folder's `SKILL.md` and follows it. Most skills need no install — the method is the skill. Where a tool is needed (ffmpeg, Node, Python, Chrome, librosa, Blender), the skill's README says so.
+Each skill folder is self-contained. An AI agent reads the folder's `SKILL.md` and follows it. Most skills need no install — the method is the skill. Where a tool is needed (ffmpeg, Node, Python, Chrome, beat-sync, Blender), the skill's README says so.
 
 A typical video runs the pipeline in this order:
 
 ```
-grill-me → ytb-research → prompt-packs / lemo-opuscar (the look)
-→ hyperframes / three.js (the scenes) → librosa (the beat grid)
-→ ytb-edit-kit / video-editing (the edit) → QC → export 1080x1920
+plan-griller → youtube-research-studio → video-prompt-library / film-style-library (the look)
+→ html-to-video-renderer / three.js (the scenes) → beat-sync (the beat grid)
+→ voiceover-edit-pipeline / video-editing (the edit) → QC → export 1080x1920
 ```
 
 ## Method skills
@@ -76,7 +78,7 @@ grill-me → ytb-research → prompt-packs / lemo-opuscar (the look)
 ## Helper scripts
 
 - [`scripts/render_frames.js`](scripts/render_frames.js) — frame-capture renderer. Loads an HTML scene over `file://`, steps through time, screenshots each frame, encodes to MP4 with ffmpeg. Use it when HyperFrames or Remotion cannot render because headless Chrome refuses localhost pages. Needs `puppeteer-core`, a headless Chrome (`CHROME_PATH`), and ffmpeg. The scene must define `window.render(t)`.
-- [`scripts/beat_grid.py`](scripts/beat_grid.py) — beat grid for a music track. Prints tempo, beat times, downbeats and a cut list (one cut per bar) as JSON. Needs a Python environment with librosa installed.
+- [`scripts/beat_grid.py`](scripts/beat_grid.py) — beat grid for a music track. Prints tempo, beat times, downbeats and a cut list (one cut per bar) as JSON. Needs a Python environment with beat-sync installed.
 
 ## Honest limits
 
@@ -88,17 +90,10 @@ grill-me → ytb-research → prompt-packs / lemo-opuscar (the look)
 
 See [docs/vm-status.md](docs/vm-status.md) for the full per-skill status sheet.
 
-## Credits
-
-Every skill credits and links its upstream repo — see each skill's README. The adapted `SKILL.md` files in this repo are written in our own words; no upstream file is copied verbatim.
-
-- **lemo-opuscar** — code is MIT; its `STYLE.md` prompts are **CC BY-NC 4.0**. This repo uses their structure only and writes the direction in its own words. Never copy a `STYLE.md` verbatim into commercial work.
-- **opus-video-prompts** (joeseesun) — **no licence file found**. This repo uses its structure only, never its prompts verbatim.
-- **awesome-opus5-5-videos** — MIT.
-- **pixelfx** — MIT.
-- **Claude Animation Base** — the kit is used with our own characters. **Clawd is Anthropic's mascot** and is never used for DigiMartrix work.
-- All other upstream repos keep their own licences — check the linked repo.
-
 ## Licence
 
 MIT for the original content in this repository (the adapted skill files, method skills, scripts, docs and logo). See [LICENSE](LICENSE). Upstream works linked or referenced here keep their own licences.
+
+## Credits
+
+Upstream sources and licences for the skills in this repo are listed in [CREDITS.md](CREDITS.md). The adapted skill files here are written in our own words; no upstream file is copied verbatim.

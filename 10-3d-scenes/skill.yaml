@@ -1,0 +1,5 @@
+name: "3d_scenes"
+title: "3D Scenes"
+description: "Build and render 3D scenes for reels and long-form video with Three.js, in 9:16 vertical or 16:9."
+category: "Work and knowledge"
+include_in_prompt: false

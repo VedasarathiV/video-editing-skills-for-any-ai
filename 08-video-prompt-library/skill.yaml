@@ -1,0 +1,5 @@
+name: "video_prompt_library"
+title: "Video Prompt Library"
+description: "Use the two prompt libraries as starting structures for code-drawn video, adapted to 9:16 and DigiMartrix style."
+category: "Work and knowledge"
+include_in_prompt: false

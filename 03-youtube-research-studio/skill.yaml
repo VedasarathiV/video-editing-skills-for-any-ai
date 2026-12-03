@@ -1,0 +1,5 @@
+name: "youtube_research_studio"
+title: "YouTube Research Studio"
+description: "Research what works, study reference videos, and write hooks and scripts in the user's voice before making a video."
+category: "Work and knowledge"
+include_in_prompt: false

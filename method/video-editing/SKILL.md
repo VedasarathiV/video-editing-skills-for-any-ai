@@ -98,7 +98,7 @@
 
 - Build the edit in this order. Design system, voiceover, word timings, shot list, storyboard stills, render, self-check.
 
-- Use the ytb-edit-kit shape for long videos. One shot per visual change, kinds from its KINDS.md, word screens, real app screens with markers, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
+- Use the voiceover-edit-pipeline shape for long videos. One shot per visual change, kinds from its KINDS.md, word screens, real app screens with markers, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
 
 - Edit for retention. Open with the payoff, not the intro. Cut any beat that does not earn the next one. Add a pattern interrupt every 30 to 60 seconds, a new visual, a question, a number, a change of pace. Never let a single static shot run past 10 seconds.
 
@@ -108,13 +108,7 @@
 
 ## Websites
 
-- [video-shotcraft gallery](https://vincentwei1021.github.io/video-shotcraft/) for 150 tuned launch-video shots to copy as shot lists.
-
-- [HyperFrames docs](https://hyperframes.heygen.com/introduction) for the HTML to MP4 render engine and its skills.
-
-- [ytb-edit-kit](https://github.com/Mohcen56/ytb-edit-kit) for the voiceover-led edit pipeline and its shot kinds.
-
-- [ytb-research-skills](https://github.com/Mohcen56/ytb-research-skills) for hooks, outliers and script checks before you edit.
+- Upstream sources for this skill are listed in [CREDITS.md](../../CREDITS.md) at the repo root.
 
 ## Alternatives for better results
 

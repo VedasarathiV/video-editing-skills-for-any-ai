@@ -1,0 +1,5 @@
+name: "blender_scenes"
+title: "Blender Scenes"
+description: "Drive Blender from an agent for CGI-grade 3D scenes on the user's Mac, for launch videos and hero shots."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "3d_glow_filters"
+title: "3D Glow Filters"
+description: "Add glow, bloom, vignette and film grain to Three.js scenes for the filmed look."
+category: "Work and knowledge"
+include_in_prompt: false

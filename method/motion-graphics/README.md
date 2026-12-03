@@ -14,6 +14,6 @@ Needs Node.js, ffmpeg, headless Chrome, and the fallback renderer in `scripts/re
 
 ## Licence note
 
-A downloaded reference is never used as-is: reverse-engineer its visual DNA and rebuild from scratch. Lemo-Opuscar STYLE.md prompts are CC BY-NC 4.0 — structure only, never verbatim.
+A downloaded reference is never used as-is: reverse-engineer its visual DNA and rebuild from scratch. Film Style Library STYLE.md prompts are CC BY-NC 4.0 — structure only, never verbatim.
 
 See `SKILL.md` in this folder for the full method.

@@ -10,6 +10,6 @@ The edit pipeline for all four video jobs: plan the edit, prepare the media, cut
 
 ## Setup
 
-Needs ffmpeg, a TTS tool, and the librosa environment for beat grids. Helper script: `scripts/beat_grid.py`.
+Needs ffmpeg, a TTS tool, and the beat-sync environment for beat grids. Helper script: `scripts/beat_grid.py`.
 
 See `SKILL.md` in this folder for the full method.
