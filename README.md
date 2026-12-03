@@ -1,6 +1,6 @@
 # Video Editing Skills for Any AI
 
-![Video Editing Skills for Any AI](logo.png)
+![Video Editing Skills for Any AI](logo.svg)
 
 **14 verified video-editing and motion-graphics skills for any AI agent — from research and scripting to code-drawn renders, beat-synced edits and 9:16 exports.**
 
