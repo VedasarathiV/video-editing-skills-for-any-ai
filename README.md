@@ -4,7 +4,9 @@
 
 **14 verified video-editing and motion-graphics skills for any AI agent — from research and scripting to code-drawn renders, beat-synced edits and 9:16 exports.**
 
-Built by [DigiMartrix](https://digimartrix.com). These skills were developed for DigiMartrix's own video production — long-form YouTube videos, motivational reels, a daily 30-second AI story series, and edits of recorded footage — and packaged here so any AI agent can use them. They were verified on a Linux VM (ffmpeg 8.1.2, Node 24, Python 3.12) and on macOS for the Blender work.
+These skills were developed for real video production — long-form YouTube videos, motivational reels, a daily 30-second AI story series, and edits of recorded footage — and packaged here so any AI agent can use them. They were verified on a Linux VM (ffmpeg 8.1.2, Node 24, Python 3.12) and on macOS for the Blender work.
+
+*Developed by DigiMartrix.*
 
 > **No Antigravity. No Claude Code.** Everything here runs on your own tools: ffmpeg, a headless browser, Python, and the skills in this repo.
 
@@ -15,7 +17,7 @@ Built by [DigiMartrix](https://digimartrix.com). These skills were developed for
 - **2 helper scripts** (`scripts/`): a frame-capture renderer for code-drawn scenes and a beat-grid script for cutting on the beat.
 - **Docs** (`docs/`): the stack overview, the install order, and an honest status sheet of what works where.
 
-The skills were written for the DigiMartrix brand (black background, blue D and red/orange M, pixel squares). Swap the palette in your brand design file for your own — the methods do not depend on the colours.
+The skills work with any brand palette. Set your colours in your brand design file — the methods do not depend on any particular colours.
 
 ## The 4 video jobs these skills serve
 
