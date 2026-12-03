@@ -2,7 +2,7 @@
 
 ## Learn the rulebook first
 
-- Clone the repo and read ANIMATION_GUIDE.md before you animate anything. It is a 36 KB rulebook. Handmade brush strokes, alive, one piece, no text, transitions always.
+- Clone the kit repo (see NOTICE.md for the source) and read ANIMATION_GUIDE.md before you animate anything. It is a 36 KB rulebook. Handmade brush strokes, alive, one piece, no text, transitions always.
 
 - Design your own character. Use the kit's engine, its brushes and its timeline. Never use the kit's mascot character for your own brand's work — design your own character.
 

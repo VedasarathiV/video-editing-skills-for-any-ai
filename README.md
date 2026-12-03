@@ -52,10 +52,10 @@ The skills work with any brand palette. Set your colours in your brand design fi
 | 5 | [Beat Sync](05-beat-sync/) | Beat and tempo analysis for music — cut the edit on the beat | Live; librosa 1.0.1 verified |
 | 6 | [Plan Griller](06-plan-griller/) | Relentless interview that sharpens a plan and builds the brand system first; also the English-coaching method | Live, no install |
 | 7 | [Film Style Library](07-film-style-library/) | 99 film styles in 15 categories for code-drawn films | Method live; 99 style files in the source library — see NOTICE.md; plugin not run |
-| 8 | [Video Prompt Library](08-video-prompt-library/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | Live, read-only |
-| 9 | [Hand-Painted Animation Kit](09-hand-painted-animation-kit/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | Kit readable; character render untested |
+| 8 | [Video Prompt Library](08-video-prompt-library/) | Two prompt libraries as starting structures for code-drawn video (703 prompts + 18 full prompts with beat grids) | Method live; prompts in the source libraries — see NOTICE.md |
+| 9 | [Hand-Painted Animation Kit](09-hand-painted-animation-kit/) | Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot | Method live; kit files in the source library — see NOTICE.md; character render untested |
 | 10 | [3D Scenes](10-3d-scenes/) | 3D scenes, cameras and lights in code, rendered to frames | Live; Three.js r187 verified |
-| 11 | [Pixel Effects](11-pixel-effects/) | 244 pixel-art effects as sprite-sheet overlays | Live; sprite-sheet render untested |
+| 11 | [Pixel Effects](11-pixel-effects/) | 244 pixel-art effects as sprite-sheet overlays | Method live; effect catalog in the source library — see NOTICE.md; sprite-sheet render untested |
 | 12 | [3D Glow Filters](12-3d-glow-filters/) | Glow, bloom, vignette and film grain on Three.js scenes | Install path verified; no graded scene rendered yet |
 | 13 | [3D Physics](13-3d-physics/) | Rapier physics in Three.js scenes: falling objects, collisions, dominoes | Install path verified; no physics scene rendered yet |
 | 14 | [Blender Scenes](14-blender-scenes/) | Drive Blender from an agent for CGI-grade 3D scenes | Mac only — cannot run on a headless VM |

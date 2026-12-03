@@ -28,11 +28,11 @@
 
 - Find the bullseye with bullseye. One topic, one audience, one promise per video.
 
-- Check the script with script_check.py before you record. Fix the pacing and the length there, not in the edit.
+- Check the script with script_check.py (in the source library — see NOTICE.md) before you record. Fix the pacing and the length there, not in the edit.
 
 ## Good output looks like
 
-- Every hook names the payoff in the first 2 seconds, the script passes script_check.py, and each video has one topic, one audience and one promise — then the video passes the [quality gates](../QUALITY.md).
+- Every hook names the payoff in the first 2 seconds, the script passes the script check (script_check.py, in the source library — see NOTICE.md), and each video has one topic, one audience and one promise — then the video passes the [quality gates](../QUALITY.md).
 
 ## Set up the tools
 

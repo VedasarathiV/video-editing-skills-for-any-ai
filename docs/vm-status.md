@@ -14,7 +14,7 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 
 - Hook-machine, study, video-breakdown, script and bullseye work with no install.
 - Test: 5 hooks generated for Episode 01, hook 1 picked.
-- NEEDS ACCOUNT: `yt.py` and channel stats need a free YouTube API key. Only when stats are needed.
+- NEEDS ACCOUNT: `yt.py` (in the source library — see NOTICE.md) and channel stats need a free YouTube API key. Only when stats are needed.
 - Fallback: hooks, scripts and study without stats. Web search for view counts when stats are missing.
 
 ### HTML-to-Video Renderer — CLI LIVE HERE, RENDER BLOCKED HERE
@@ -44,9 +44,9 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 - Test: headless screenshot at 1080x1920, and the fallback renderer on a time-driven scene.
 - Fallback: none needed. Render through the fallback renderer.
 
-### Pixel Effects — LIVE HERE, RENDER UNTESTED
+### Pixel Effects — METHOD LIVE HERE, RENDER UNTESTED
 
-- Effects are copied per use from the effect catalog. No install needed.
+- Effects are copied per use from the effect catalog in the source library (see NOTICE.md). No install needed.
 - Render of an effect as a sprite sheet is not yet tested here. The mechanism is standard: copy the effect code, render a sprite sheet, overlay with ffmpeg.
 - Fallback: a real video clip instead of a pixel effect when the real thing fits better.
 
@@ -55,15 +55,15 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 - Cannot run on this VM. No Blender, no display.
 - Fallback: Three.js for 3D scenes on this VM. Blender scenes only on a desktop with Blender installed.
 
-### Video Prompt Library — LIVE HERE
+### Video Prompt Library — METHOD LIVE HERE
 
-- One skill covering two prompt libraries: 703 prompts in the first, 18 full prompts and 54 cases in the second. Read-only use. No install needed.
+- One skill covering two prompt libraries: 703 prompts in the first, 18 full prompts and 54 cases in the second — the prompt files live in the source libraries (see NOTICE.md). Read-only use. No install needed.
 - Test: prompt structure and beat-grid structure used in the Episode 01 clip prompts.
 - Watch out: one library has no licence file found. Use the structure, do not copy prompts verbatim.
 
-### Hand-Painted Animation Kit — PARTLY LIVE HERE, RENDER UNTESTED
+### Hand-Painted Animation Kit — METHOD LIVE HERE, RENDER UNTESTED
 
-- Kit is readable here. Render needs Node.js, Google Chrome and ffmpeg, all present.
+- The method lives here; the kit files (ANIMATION_GUIDE.md, src/core.js) live in the source library (see NOTICE.md). Render needs Node.js, Google Chrome and ffmpeg, all present.
 - Render of a character is not yet tested here. Canvas must change to 1080x1920, and watercolour fills are slow without a GPU.
 - Fallback: fallback renderer with the 1080x1920 canvas change. Heavy fills saved for hero shots only.
 - Watch out: the kit ships with a mascot character. Never use it for your own brand's work — design your own character.

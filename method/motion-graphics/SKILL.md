@@ -18,7 +18,7 @@
 
 - Never copy a STYLE.md word for word into commercial work. Its style prompts are CC BY-NC 4.0. Use the structure and the rules, then write the direction in your own words for your brand.
 
-- Take prompts from the video-prompt-library skill when you need a starting point. It holds 703 prompts in one repo and 18 full prompts with beat grids in the other. Copy the structure, swap in your topic, your brand and your colours.
+- Take prompts from the video-prompt-library skill when you need a starting point. It holds 703 prompts in one repo and 18 full prompts with beat grids in the other (see NOTICE.md). Copy the structure, swap in your topic, your brand and your colours.
 
 ## Which look per video type
 

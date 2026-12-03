@@ -172,7 +172,7 @@ Research what works before you make anything: outliers, hooks, scripts in the cr
 
 150 tuned launch-video shots from real product pages, storyboarded into an editable MP4. Frames come from your own screenshots, never from a video model.
 
-- **Install:** none for the library itself.
+- **Install:** none for the method. The 150 shots live in the source library (see NOTICE.md).
 - **Needs:** Node and npm, ffmpeg and ffprobe, headless Chrome for page capture.
 - **Verify:** `ffmpeg -version && ffprobe -version` both print 7+.
 
@@ -202,17 +202,17 @@ The planning step (step 1) for every video — and the questioning method for En
 
 ### Skill 7 — Film Style Library (`07-film-style-library/`)
 
-99 film styles in 15 categories for code-drawn films. Pick a style, read its STYLE.md, adapt it to 9:16, build the film with your own tools.
+99 film styles in 15 categories for code-drawn films. Pick a style, read its STYLE.md in the source library (see NOTICE.md), adapt it to 9:16, build the film with your own tools.
 
-- **Install:** none for the method. Read the style index, then read the one STYLE.md you picked.
+- **Install:** none for the method. Read the style index in the source library (see NOTICE.md), then read the one STYLE.md you picked.
 - **Verify:** confirm the style you picked has a demo film, and watch it before you commit to the style.
 - **Licence rule — do not skip this:** the STYLE.md prompts are **CC BY-NC 4.0**. Use the structure and the rules, then write the direction in your own words. **Never copy a STYLE.md verbatim into commercial work.**
 
 ### Skill 8 — Video Prompt Library (`08-video-prompt-library/`)
 
-Two prompt libraries as starting structures for code-drawn video: 703 prompts in one, 18 full prompts with beat grids in the other.
+Two prompt libraries as starting structures for code-drawn video (see NOTICE.md): 703 prompts in one, 18 full prompts with beat grids in the other.
 
-- **Install:** none. Read-only use.
+- **Install:** none. Read-only use — read the prompts from the source libraries (see NOTICE.md).
 - **Verify:** nothing to run — the libraries are reference material.
 - **Licence note:** one library is MIT; the other has no licence file found — use its structure, do not copy its prompts verbatim into commercial work.
 
@@ -220,11 +220,11 @@ Two prompt libraries as starting structures for code-drawn video: 703 prompts in
 
 Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot. For AI series episodes — animate your own character, never the bundled mascot.
 
-- **Install:** get the animation kit files into your project, then run `npm install` in the kit folder.
+- **Install:** get the animation kit files into your project (see NOTICE.md), then run `npm install` in the kit folder.
 - **Needs:** Node.js, Google Chrome, ffmpeg.
 - **Before you animate:** change the canvas in `src/core.js` to 1080x1920 for reels.
 - **Verify:** `node render.mjs --clip --out=out/video.mp4` renders a test clip.
-- **Status here:** kit readable; character render untested on this VM. The bundled mascot is not yours — design your own character.
+- **Status here:** method live here; the kit files live in the source library (see NOTICE.md). Character render untested on this VM. The bundled mascot is not yours — design your own character.
 
 ### Skill 10 — 3D Scenes (`10-3d-scenes/`)
 
@@ -245,9 +245,9 @@ Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot
 
 244 pixel-art effects as sprite-sheet overlays. Fire, magic, lightning and impacts read well at reel size; spawn and death effects work for AI series transitions.
 
-- **Install:** none. Copy the effect code you need, render it as a sprite sheet, overlay with ffmpeg.
-- **Verify:** nothing to run — pick the effect from the effect catalog first.
-- **Status here:** live; sprite-sheet render untested here (the mechanism is standard: copy effect code, render sprite sheet, overlay with ffmpeg).
+- **Install:** none. Copy the effect code you need from the effect catalog in the source library (see NOTICE.md), render it as a sprite sheet, overlay with ffmpeg.
+- **Verify:** nothing to run — pick the effect from the effect catalog in the source library (see NOTICE.md) first.
+- **Status here:** method live here; the effect catalog lives in the source library (see NOTICE.md). Sprite-sheet render untested here (the mechanism is standard: copy effect code, render sprite sheet, overlay with ffmpeg).
 
 ### Skill 12 — 3D Glow Filters (`12-3d-glow-filters/`)
 
