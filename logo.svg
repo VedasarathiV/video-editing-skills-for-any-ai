@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Video Editing Skills for Any AI — DigiMartrix">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Video Editing Skills for Any AI">
   <defs>
-    <linearGradient id="mGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FF3B30"/>
-      <stop offset="1" stop-color="#FF7A18"/>
-    </linearGradient>
     <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="2" fill="#1C1C2A"/>
     </pattern>
@@ -11,88 +7,29 @@
   <rect width="1280" height="640" fill="#07070B"/>
   <rect width="1280" height="640" fill="url(#dots)" opacity="0.55"/>
   <rect x="56" y="52" width="16" height="16" rx="3" fill="#2E7CF6"/>
-    <rect x="1216" y="66" width="14" height="14" rx="3" fill="#FF7A18"/>
-    <rect x="1196" y="556" width="16" height="16" rx="3" fill="#FF3B30"/>
-    <rect x="64" y="576" width="12" height="12" rx="3" fill="#2E7CF6"/>
-    <rect x="726" y="88" width="12" height="12" rx="3" fill="#FF7A18"/>
-    <rect x="726" y="540" width="12" height="12" rx="3" fill="#2E7CF6"/>
-  <!-- Pixel-block DM monogram -->
-  <g>
-    <rect x="80" y="131" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="131" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="164" y="131" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="206" y="131" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="248" y="131" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="173" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="173" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="290" y="173" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="173" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="215" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="215" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="215" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="257" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="257" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="257" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="299" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="299" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="299" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="341" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="341" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="341" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="383" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="383" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="383" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="425" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="425" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="290" y="425" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="332" y="425" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="80" y="467" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="122" y="467" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="164" y="467" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="206" y="467" width="36" height="36" rx="6" fill="#2E7CF6"/>
-    <rect x="248" y="467" width="36" height="36" rx="6" fill="#2E7CF6"/>
-  </g>
-  <g>
-    <rect x="414" y="131" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="131" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="173" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="456" y="173" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="624" y="173" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="173" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="215" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="498" y="215" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="582" y="215" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="215" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="257" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="540" y="257" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="257" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="299" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="299" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="341" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="341" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="383" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="383" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="425" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="425" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="414" y="467" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-    <rect x="666" y="467" width="36" height="36" rx="6" fill="url(#mGrad)"/>
-  </g>
-  <!-- Play badge -->
-  <circle cx="655" cy="465" r="62" fill="#FFFFFF"/>
-  <polygon points="638,438 638,492 686,465" fill="#07070B"/>
+  <rect x="1216" y="66" width="14" height="14" rx="3" fill="#FF7A18"/>
+  <rect x="1196" y="556" width="16" height="16" rx="3" fill="#FF3B30"/>
+  <rect x="64" y="576" width="12" height="12" rx="3" fill="#2E7CF6"/>
+  <rect x="726" y="88" width="12" height="12" rx="3" fill="#FF7A18"/>
+  <rect x="726" y="540" width="12" height="12" rx="3" fill="#2E7CF6"/>
+  <!-- Play button (generic video motif) -->
+  <circle cx="640" cy="150" r="58" fill="#FFFFFF"/>
+  <polygon points="622,122 622,178 668,150" fill="#07070B"/>
   <!-- Wordmark -->
-  <text x="790" y="238" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900" fill="#FFFFFF" letter-spacing="1">VIDEO EDITING</text>
-  <text x="790" y="300" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900" fill="#FFFFFF" letter-spacing="1">SKILLS</text>
-  <text x="790" y="352" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#2E7CF6" letter-spacing="8">FOR ANY AI</text>
-  <rect x="790" y="392" width="14" height="14" rx="3" fill="#2E7CF6"/>
-    <rect x="814" y="392" width="14" height="14" rx="3" fill="#FF3B30"/>
-    <rect x="838" y="392" width="14" height="14" rx="3" fill="#FF7A18"/>
-    <rect x="862" y="392" width="14" height="14" rx="3" fill="#2E7CF6"/>
-    <rect x="886" y="392" width="14" height="14" rx="3" fill="#FF3B30"/>
-    <rect x="910" y="392" width="14" height="14" rx="3" fill="#FF7A18"/>
-    <rect x="934" y="392" width="14" height="14" rx="3" fill="#2E7CF6"/>
-    <rect x="958" y="392" width="14" height="14" rx="3" fill="#FF3B30"/>
-    <rect x="982" y="392" width="14" height="14" rx="3" fill="#FF7A18"/>
-    <rect x="1006" y="392" width="14" height="14" rx="3" fill="#2E7CF6"/>
-  <text x="790" y="442" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#9CA3AF" letter-spacing="5">BY DIGIMARTRIX</text>
+  <text x="640" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="900" fill="#FFFFFF" letter-spacing="1">VIDEO EDITING</text>
+  <text x="640" y="398" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="900" fill="#FFFFFF" letter-spacing="1">SKILLS</text>
+  <text x="640" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#2E7CF6" letter-spacing="10">FOR ANY AI</text>
+    <rect x="525" y="486" width="14" height="14" rx="3" fill="#2E7CF6"/>
+    <rect x="549" y="486" width="14" height="14" rx="3" fill="#FF3B30"/>
+    <rect x="573" y="486" width="14" height="14" rx="3" fill="#FF7A18"/>
+    <rect x="597" y="486" width="14" height="14" rx="3" fill="#2E7CF6"/>
+    <rect x="621" y="486" width="14" height="14" rx="3" fill="#FF3B30"/>
+    <rect x="645" y="486" width="14" height="14" rx="3" fill="#FF7A18"/>
+    <rect x="669" y="486" width="14" height="14" rx="3" fill="#2E7CF6"/>
+    <rect x="693" y="486" width="14" height="14" rx="3" fill="#FF3B30"/>
+    <rect x="717" y="486" width="14" height="14" rx="3" fill="#FF7A18"/>
+    <rect x="741" y="486" width="14" height="14" rx="3" fill="#2E7CF6"/>
+  <line x1="560" y1="530" x2="720" y2="530" stroke="#3A3A4A" stroke-width="2"/>
+  <circle cx="452" cy="566" r="6" fill="#2DD4BF"/>
+  <text x="640" y="572" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" letter-spacing="2">Developed by DigiMartrix</text>
 </svg>
