@@ -10,6 +10,8 @@ These skills were developed for real video production — long-form YouTube vide
 
 > **No Antigravity. No Claude Code.** Everything here runs on your own tools: ffmpeg, a headless browser, Python, and the skills in this repo.
 
+**Setup:** follow the [full setup guide](SETUP.md) — prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
+
 ## What this is
 
 - **14 skills**, each adapted from a real open-source repo, ranked by how useful it actually is — not by stars. Each folder has `SKILL.md` (the method), `README.md` (what it does, when to use it, its status) and `skill.yaml`.
