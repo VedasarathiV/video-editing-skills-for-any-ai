@@ -1,6 +1,6 @@
 # Video Editing Skills for Any AI
 
-<p align="center"><a href="intro-video.mp4"><img src="intro-banner.gif" width="100%" alt="Video Editing Skills for Any AI — click to watch the intro"></a></p>
+<p align="center"><a href="https://github.com/user-attachments/assets/b794b2c9-69af-40af-9078-140bea679f06" target="_blank"><img src="intro-banner.gif" width="100%" alt="Video Editing Skills for Any AI — click to watch the intro"></a></p>
 
 <p align="center"><a href="README.md#the-14-skills-ranked-by-usefulness"><img src="https://img.shields.io/badge/skills-14_verified-2E7CF6" alt="14 verified skills"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-22c55e" alt="MIT licence"></a> <a href="SETUP.md"><img src="https://img.shields.io/badge/setup-full_guide-2E7CF6" alt="Setup guide"></a></p>
 
