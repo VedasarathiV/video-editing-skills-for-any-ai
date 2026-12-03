@@ -1,6 +1,6 @@
 # Video Editing Skills for Any AI
 
-<p align="center"><a href="https://github.com/user-attachments/assets/b794b2c9-69af-40af-9078-140bea679f06" target="_blank"><img src="intro-banner.gif" width="100%" alt="Video Editing Skills for Any AI — click to watch the intro"></a></p>
+<p align="center"><img src="intro-banner.gif" width="100%" alt="Video Editing Skills for Any AI"></p>
 
 <p align="center"><a href="README.md#the-14-skills-ranked-by-usefulness"><img src="https://img.shields.io/badge/skills-14_verified-2E7CF6" alt="14 verified skills"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-22c55e" alt="MIT licence"></a> <a href="SETUP.md"><img src="https://img.shields.io/badge/setup-full_guide-2E7CF6" alt="Setup guide"></a></p>
 
@@ -17,9 +17,9 @@ These skills were built for real video production — long-form YouTube videos, 
 - **First video in about 30 minutes** — follow the [full setup guide](SETUP.md): prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
 - **Shipping a video?** Check it against the [quality gates](QUALITY.md) — resolution and encode specs, −14 LUFS audio, captions, pacing, hook rule and the watch-once test, per video type.
 
-▶️ **Watch the intro (12 seconds):** click the banner above, or press play below.
+▶️ **Watch the intro (11 seconds):** press play below.
 
-https://github.com/user-attachments/assets/b794b2c9-69af-40af-9078-140bea679f06
+https://github.com/user-attachments/assets/b69b27df-19f6-432b-9599-9162984fb176
 
 ## What this is
 
