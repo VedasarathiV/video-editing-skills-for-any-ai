@@ -1,6 +1,6 @@
 # Video Editing Skills for Any AI
 
-![Video Editing Skills for Any AI](logo.svg)
+[![Video Editing Skills for Any AI](intro-banner.gif)](intro-video.mp4)
 
 **14 verified video-editing and motion-graphics skills for any AI agent — from research and scripting to code-drawn renders, beat-synced edits and 9:16 exports.**
 
@@ -17,8 +17,6 @@ These skills were developed for real video production — long-form YouTube vide
 ▶️ **Watch the intro (12 seconds):**
 
 ![Intro video — what these skills build](intro-video.mp4)
-
-Social preview image: [logo.png](logo.png)
 
 ## What this is
 
