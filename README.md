@@ -17,9 +17,9 @@ These skills were built for real video production — long-form YouTube videos, 
 - **First video in about 30 minutes** — follow the [full setup guide](SETUP.md): prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
 - **Shipping a video?** Check it against the [quality gates](QUALITY.md) — resolution and encode specs, −14 LUFS audio, captions, pacing, hook rule and the watch-once test, per video type.
 
-▶️ **Watch the intro (12 seconds):** click the banner above, or play [intro-video.mp4](intro-video.mp4) below.
+▶️ **Watch the intro (12 seconds):** click the banner above, or press play below.
 
-![Intro video — what these skills build](intro-video.mp4)
+https://github.com/user-attachments/assets/b794b2c9-69af-40af-9078-140bea679f06
 
 ## What this is
 
