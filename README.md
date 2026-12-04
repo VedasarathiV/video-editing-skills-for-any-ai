@@ -17,6 +17,69 @@ These skills were built for real video production — long-form YouTube videos, 
 - **First video in about 30 minutes** — follow the [full setup guide](SETUP.md): prerequisites with exact versions, all 14 skills in ranking order with install and verify commands, environment rules, a worked example, and troubleshooting.
 - **Shipping a video?** Check it against the [quality gates](QUALITY.md) — resolution and encode specs, −14 LUFS audio, captions, pacing, hook rule and the watch-once test, per video type.
 
+## Install
+
+9 of the 14 skills need no install at all — the method is the skill. You only install the tools, then clone the repo.
+
+**1. Prerequisites** — Node 22+, Python 3.10+, ffmpeg 7+, git:
+
+```bash
+# Linux
+sudo apt install -y ffmpeg git python3 python3-venv
+# Node 22+ via nvm (restart your shell after installing nvm, then):
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+nvm install 22
+nvm use 22
+
+# macOS
+brew install ffmpeg node python git
+
+# Windows (PowerShell)
+winget install Gyan.FFmpeg OpenJS.NodeJS Python.Python.3 Git.Git
+```
+
+**2. Clone the repo** — this installs the skills themselves:
+
+```bash
+git clone https://github.com/VedasarathiV/video-editing-skills-for-any-ai.git
+cd video-editing-skills-for-any-ai
+```
+
+**3. Tools the skills need:**
+
+```bash
+# Beat Sync — librosa, in a virtual environment (never into system Python)
+python3 -m venv .venv
+source .venv/bin/activate   # macOS / Linux
+# .venv\Scripts\activate    # Windows (PowerShell)
+pip install librosa
+
+# Fallback renderer — headless Chrome driver
+npm install puppeteer-core
+export CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"  # macOS
+# export CHROME_PATH="/usr/bin/google-chrome"  # Linux
+```
+
+**4. Per-skill installs** — only if you use that skill:
+
+```bash
+npx hyperframes init my-video                         # Skill 2 — HTML-to-Video Renderer
+npm install three                                      # Skill 10 — 3D Scenes
+npm install @react-three/postprocessing                # Skill 12 — 3D Glow Filters
+npm install @react-three/fiber @react-three/rapier     # Skill 13 — 3D Physics
+uvx mcp-for-blender setup                              # Skill 14 — Blender Scenes (desktop only)
+```
+
+**Verify it works:**
+
+```bash
+node --version && python3 --version && ffmpeg -version
+python -c "import librosa; print(librosa.__version__)"   # in the venv — expected 1.0.1
+npx hyperframes --version                                # expected 0.10.10
+```
+
+Full guide with troubleshooting: [SETUP.md](SETUP.md).
+
 ▶️ **Watch the intro (11 seconds):** press play below.
 
 https://github.com/user-attachments/assets/b69b27df-19f6-432b-9599-9162984fb176
