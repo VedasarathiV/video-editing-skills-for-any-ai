@@ -2,7 +2,7 @@
 
 ## Add physics to a 3D scene
 
-- Install with `npm install @react-three/fiber @react-three/rapier`. Build the scene with the Three.js skill first, then add physics to it.
+- Install with `npm install @react-three/fiber @react-three/rapier`. Build the scene with the 3D Scenes skill first, then add physics to it.
 
 - Use physics only when the shot needs it. Falling objects, collisions, dominoes and stacking all earn it. A static scene does not.
 
@@ -16,7 +16,7 @@
 
 ## Render the scene
 
-- Render with the fallback renderer at `scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
+- Render with the fallback renderer at `../scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
 
 - Set the viewport to 1080x1920 for reels and 1920x1080 for long-form. Render at 30 fps unless the brief says otherwise.
 

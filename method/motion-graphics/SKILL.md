@@ -8,7 +8,7 @@
 
 - Go to Pinterest yourself and take what you need: photos, video templates, footages. Use a free Pinterest downloader site (FetchPins, TapDL, PinFlik, Seekin, DownloadPins — all free, no login): copy the pin link, paste it in, download the MP4. DownloadPins can also pull a whole public board as a ZIP. HARD RULE: never use a downloaded Pinterest video as-is. Always reverse-engineer its visual DNA and rebuild the motion graphics from scratch in your own words and style. Using the reference directly is NOT the correct way.
 
-- Colours are chosen per content, naturally. There is NO rule that DigiMartrix colours must be used. Use whatever colours that particular thing needs. The DigiMartrix palette (black, blue D, red/orange M, pixel squares) is only the default for brand posts, never a mandate.
+- Colours are chosen per content, naturally. There is NO rule that the brand colours must be used. Use whatever colours that particular thing needs. The brand palette (black, blue D, red/orange M, pixel squares) is only the default for brand posts, never a mandate.
 
 - Name the style in plain words before you build it. Write down its colours, its texture, its pace and its one signature move.
 
@@ -46,7 +46,7 @@
 
 - Write the scene as code, not as a video prompt. HTML and canvas, Three.js, p5.js or a HyperFrames composition all work. The code is the video.
 
-- Use Three.js for 3D scenes. Install it with `npm install three`, build the scene, the camera and the lights, and render frames with the fallback renderer at `scripts/render_frames.js`.
+- Use Three.js for 3D scenes. Install it with `npm install three`, build the scene, the camera and the lights, and render frames with the fallback renderer at `../../scripts/render_frames.js`.
 
 - Add physics with 3D Physics when things should fall, collide or stack. Install `@react-three/fiber` and `@react-three/rapier` and keep the physics in the same scene as the render.
 
@@ -56,7 +56,7 @@
 
 - Use the hand-painted animation kit for hand-painted characters. Open the kit, read ANIMATION_GUIDE.md first, design your own character, and change the canvas in src/core.js to 1080x1920 before you animate. Never use the kit's mascot character for your own brand's work.
 
-- Use launch-shot-library for launch videos. Capture the real product pages, pick shots from its 150 shot library, storyboard the film, and animate with Remotion.
+- Use launch-shot-library for launch videos. Capture the real product pages, pick shots from its 150-shot source library, storyboard the film, and animate with Remotion.
 
 ## Render the video
 
@@ -64,7 +64,7 @@
 
 - HyperFrames render can be blocked in sandboxed environments where headless Chrome refuses localhost pages. If it is blocked, use the fallback renderer below.
 
-- Use the fallback renderer when HyperFrames is blocked. Write the scene as an HTML file that defines window.render(t), then run `node scripts/render_frames.js scene.html --out out.mp4 --seconds 6 --fps 30 --width 1080 --height 1920`. It captures frames over file:// and encodes them with ffmpeg. Verified working at 1080x1920.
+- Use the fallback renderer when HyperFrames is blocked. Write the scene as an HTML file that defines window.render(t), then run `node ../../scripts/render_frames.js scene.html --out out.mp4 --seconds 6 --fps 30 --width 1080 --height 1920`. It captures frames over file:// and encodes them with ffmpeg. Verified working at 1080x1920.
 
 - Remotion scenes hit the same localhost block. Render them with the fallback renderer.
 
@@ -76,7 +76,7 @@
 
 - Never ship a raw HyperFrames look. It visibly looks AI-made until you polish it to the brand. Run this polish checklist on every render before handover.
 
-- Colours are per content, naturally — no mandatory DigiMartrix palette. Use whatever colours that particular video needs. Recolour only when the reference's colours clash with the content's own feeling, not to force the brand palette.
+- Colours are per content, naturally — no mandatory brand palette. Use whatever colours that particular video needs. Recolour only when the reference's colours clash with the content's own feeling, not to force the brand palette.
 
 - Set the type to the brand fonts and sizes from the brand guidelines file. Captions stay large, high contrast, and never more than six words on screen.
 
@@ -86,7 +86,7 @@
 
 - Watch the finished render once and ask if it looks like a real brand video or a generic AI video. If it looks generic, add one real detail from the user's own work before you add any effect. Then check it against the [quality gates](../../QUALITY.md) before handover.
 
-- Output is comparatively similar but better on cloud. Local renders work for drafts and tests. For the best final quality, render on a cloud run or the user's Mac.
+- Local renders work for drafts and tests. For the best final quality, render on a cloud run or the user's Mac.
 
 ## Use 3D where it earns its place
 
@@ -94,7 +94,7 @@
 
 - Run Blender work on a real desktop with Blender installed, never on a headless VM. A headless VM has no Blender and no display. Keep the Blender scenes and the rendered frames in the project folder so the edit can use them.
 
-- Colours in 3D scenes are per content, naturally — same rule as everywhere else. No mandatory DigiMartrix palette; use whatever colours that scene needs.
+- Colours in 3D scenes are per content, naturally — same rule as everywhere else. No mandatory brand palette; use whatever colours that scene needs.
 
 ## Make long-form the same way
 

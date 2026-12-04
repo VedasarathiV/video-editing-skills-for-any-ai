@@ -1,6 +1,6 @@
 # YouTube Research Studio
 
-**Status here:** Live here; channel stats need a free YouTube API key, hooks and scripts work without it.
+**Status here:** Partly live here — the method is summarised here and the 11 sub-skills live in the source library (see NOTICE.md); channel stats need a free YouTube API key, hooks and scripts work without it.
 
 **Use it for:** The research step before any video. Long-form first, then all four jobs.
 

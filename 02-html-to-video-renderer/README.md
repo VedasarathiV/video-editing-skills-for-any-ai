@@ -1,6 +1,6 @@
 # HTML-to-Video Renderer
 
-**Status here:** CLI 0.10.10 live here; render blocked in sandboxed Chrome (localhost block) — the fallback renderer in `scripts/` works instead.
+**Status here:** CLI 0.10.11 live here; render blocked in sandboxed Chrome (localhost block) — the fallback renderer in `scripts/` works instead.
 
 **Use it for:** The render step for all four video jobs. The camera for the code timeline.
 
@@ -12,7 +12,7 @@ Write each scene as plain HTML with no React and no build step, then render it f
 
 Needs Node.js 22+ and ffmpeg. `npx hyperframes init my-video`, write scenes, `npx hyperframes preview`, then `npx hyperframes render`. Point it at your headless Chrome with `HYPERFRAMES_BROWSER_PATH`.
 
-## Licence note
+## Polish
 
 Polish every render to your brand. A raw HyperFrames look visibly looks AI-made.
 

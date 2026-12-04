@@ -6,7 +6,7 @@
 
 ## What it does
 
-99 film styles in 15 categories for code-drawn films: canvas and WebGL, TTS narration, free sample music. Pick a style, read its STYLE.md, adapt it to 9:16, and build the film with your own tools. Whiteboard Explainer for learning, Watercolor and Crayon for the AI series, Caption News for news posts.
+99 film styles in the source library, in 15 categories for code-drawn films: canvas and WebGL, TTS narration, free sample music. Pick a style, read its STYLE.md, adapt it to 9:16, and build the film with your own tools. Whiteboard Explainer for learning, Watercolor and Crayon for the AI series, Caption News for news posts.
 
 ## Setup
 

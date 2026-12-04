@@ -19,7 +19,7 @@ Plain per-skill status, verified on our Linux VM (ffmpeg 8.1.2, Node v24.22.1, P
 
 ### HTML-to-Video Renderer — CLI LIVE HERE, RENDER BLOCKED HERE
 
-- CLI 0.10.10 installed and verified. Sample project scaffolds.
+- CLI 0.10.11 installed and verified. Sample project scaffolds.
 - Render BLOCKED HERE: the patched Chrome refuses to load localhost pages, and HyperFrames serves its project over localhost.
 - Fallback: `scripts/render_frames.js`. Loads the scene over `file://` and encodes frames with ffmpeg. Verified at 1080x1920.
 - Test: 6-second 1080x1920 proof clip, loudness −15.3 LUFS.

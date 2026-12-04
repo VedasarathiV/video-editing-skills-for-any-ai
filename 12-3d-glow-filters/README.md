@@ -10,6 +10,6 @@ Postprocessing for react-three-fiber: EffectComposer with Bloom, Vignette, Noise
 
 ## Setup
 
-`npm install @react-three/postprocessing`, alongside a Three.js scene built with the three.js skill. Render with the fallback renderer in `scripts/`.
+`npm install @react-three/postprocessing`, alongside a Three.js scene built with the 3D Scenes skill. Render with the fallback renderer in `scripts/`.
 
 See `SKILL.md` in this folder for the full method.

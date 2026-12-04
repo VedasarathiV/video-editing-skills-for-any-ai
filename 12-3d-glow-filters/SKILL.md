@@ -2,7 +2,7 @@
 
 ## Add the filmed look
 
-- Install with `npm install @react-three/postprocessing`. Use it with a Three.js scene built by the Three.js skill.
+- Install with `npm install @react-three/postprocessing`. Use it with a Three.js scene built by the 3D Scenes skill.
 
 - Use Bloom for glow, Vignette for focus and Noise for grain. Keep the grade subtle so the brand stays readable.
 
@@ -12,7 +12,7 @@
 
 ## Render the scene
 
-- Render with the fallback renderer at `scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
+- Render with the fallback renderer at `../scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
 
 - Set the viewport to 1080x1920 for reels and 1920x1080 for long-form. Render at 30 fps unless the brief says otherwise.
 

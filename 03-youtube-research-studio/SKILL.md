@@ -36,7 +36,7 @@
 
 ## Set up the tools
 
-- Use the method here. The 11 skills live in this skill file and in the repo docs. No install is needed here. We do not use Claude Code or Antigravity. Read the skill you need from the repo, then run its steps with our own tools. It needs Python 3.10+ and ffmpeg.
+- Use the method here. The 11 skills live in the source library (see NOTICE.md); this file summarises the 9 used most. No install is needed here. We do not use Claude Code or Antigravity. Read the skill you need from the repo, then run its steps with our own tools. It needs Python 3.10+ and ffmpeg.
 
 - A free YouTube API key is needed for view counts and channel stats. Ask the user for it only when stats are needed.
 

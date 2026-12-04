@@ -12,11 +12,11 @@
 
 ## Animate and cut
 
-- Use the shot library here. Pick the shots, capture the real product pages with the headless Chrome wrapper, and build the shots with our own tools. We do not use Claude Code here. The recipe cards are the usable part. It needs Node and npm, ffmpeg and ffprobe, and the Chrome wrapper for page capture.
+- Use the shot library here. Pick the shots, capture the real product pages with the CHROME_PATH-pointed headless Chrome, and build the shots with our own tools. We do not use Claude Code here. The recipe cards are the usable part. It needs Node and npm, ffmpeg and ffprobe, and the CHROME_PATH-pointed headless Chrome for page capture.
 
 - Animate with Remotion. Cut to the beat with the beat-sync skill, and add sound design last.
 
-- Remotion renders over localhost, which some sandboxed Chrome builds block. Render the shots with the fallback renderer at `scripts/render_frames.js`.
+- Remotion renders over localhost, which some sandboxed Chrome builds block. Render the shots with the fallback renderer at `../scripts/render_frames.js`.
 
 - Hand back an editable MP4. Keep the shot list and the screenshots in the project folder so the film can be re-cut.
 
@@ -28,4 +28,4 @@
 
 - When the product has no page worth capturing, use real app screenshots from the user's Mac instead.
 
-- When a launch video needs a 3D hero shot, build it with the Three.js skill and cut it in as one shot.
+- When a launch video needs a 3D hero shot, build it with the 3D Scenes skill and cut it in as one shot.

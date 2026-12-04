@@ -16,7 +16,6 @@ frames-*/
 *.wav
 *.mov
 *.png
-!logo.png
 
 # Logs and local config
 *.log

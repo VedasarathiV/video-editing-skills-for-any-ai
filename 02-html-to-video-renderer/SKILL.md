@@ -4,9 +4,9 @@
 
 - HyperFrames is not a video generator. The agent writes the timeline as code, and HyperFrames renders that code frame by frame into a real MP4 on the local machine. Think of it as a web page that plays like a video.
 
-- Requirements are Node.js 22+, FFmpeg, and Python 3.10+ for the edit kit. All three are verified on this VM.
+- Requirements are Node.js 22+ and FFmpeg. Both are verified on this VM.
 
-- Output is comparatively similar but better on cloud. Local renders work for drafts and tests. For the best final quality, render on a cloud run or the user's Mac.
+- Local renders work for drafts and tests. For the best final quality, render on a cloud run or the user's Mac.
 
 ## Write a scene as HTML
 
@@ -24,7 +24,7 @@
 
 - Render can be blocked in sandboxed environments: some headless Chrome builds refuse to load localhost pages, and HyperFrames serves its project over localhost. If that happens, use the fallback renderer below.
 
-- Use the fallback renderer when HyperFrames is blocked. Write the scene as an HTML file that defines window.render(t), then run `node scripts/render_frames.js scene.html --out out.mp4 --seconds 6 --fps 30 --width 1080 --height 1920`. It captures frames over file:// and encodes them with ffmpeg. Verified working at 1080x1920.
+- Use the fallback renderer when HyperFrames is blocked. Write the scene as an HTML file that defines window.render(t), then run `node ../scripts/render_frames.js scene.html --out out.mp4 --seconds 6 --fps 30 --width 1080 --height 1920`. It captures frames over file:// and encodes them with ffmpeg. Verified working at 1080x1920.
 
 - Set TMPDIR to a directory with plenty of free space for any render. Renders fail on small tmpfs mounts for lack of space.
 
@@ -36,6 +36,6 @@
 
 ## Alternatives for better results
 
-- When a scene needs real 3D, build it with the Three.js skill and cut it in as a shot.
+- When a scene needs real 3D, build it with the 3D Scenes skill and cut it in as a shot.
 
 - When a scene fights you for more than an hour, shoot the same beat with real footage or a real screenshot instead.

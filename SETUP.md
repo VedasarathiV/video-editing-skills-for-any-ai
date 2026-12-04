@@ -34,11 +34,21 @@ git --version
 ```bash
 sudo apt update && sudo apt install -y ffmpeg git python3 python3-venv
 
+# ffmpeg version check: stock Ubuntu 24.04 / Debian 12 repos ship ffmpeg 6.1.1,
+# below the 7+ this repo needs. If `ffmpeg -version` prints below 7, use the
+# static build from johnvansickle.com instead (URL verified returning 200 on 2026-12-04):
+cd /tmp
+curl -L -o ffmpeg-release-amd64-static.tar.xz https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+tar xf ffmpeg-release-amd64-static.tar.xz
+sudo cp ffmpeg-*-static/ffmpeg ffmpeg-*-static/ffprobe /usr/local/bin/
+ffmpeg -version   # should now print 7+
+
 # Node.js 22+ — use nvm (recommended) or NodeSource:
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 # then restart your shell, then:
 nvm install 22
 nvm use 22
+nvm alias default 22
 ```
 
 ### macOS
@@ -53,7 +63,7 @@ brew install uv
 ### Windows
 
 ```powershell
-winget install Gyan.FFmpeg OpenJS.NodeJS Python.Python.3 Git.Git
+winget install Gyan.FFmpeg OpenJS.NodeJS Python.Python.3 Git.Git --accept-package-agreements --accept-source-agreements
 # Blender (only for skill 14):
 winget install BlenderFoundation.Blender
 ```
@@ -71,6 +81,8 @@ cd video-editing-skills-for-any-ai
 
 Everything below runs from this folder unless it says otherwise.
 
+> **Fresh-checkout state:** a fresh clone has NO `.venv` and NO `node_modules/` or `package.json`. The verify commands in this section only work AFTER you create the venv (`python3 -m venv .venv`), install librosa into it (`pip install librosa`), and run `npm install puppeteer-core` — that last command creates `package.json` for you.
+
 ### Python virtual environment (do this once)
 
 The beat-sync skill needs `librosa`, and it must live in a virtual environment — do **not** install it into system Python.
@@ -80,7 +92,7 @@ python3 -m venv .venv
 source .venv/bin/activate        # macOS / Linux
 # .venv\Scripts\activate        # Windows (PowerShell)
 pip install librosa
-python -c "import librosa; print(librosa.__version__)"
+python3 -c "import librosa; print(librosa.__version__)"
 ```
 
 Expected output: a version number (verified here: `1.0.1`). Keep this venv activated whenever you run `scripts/beat_grid.py`.
@@ -128,6 +140,9 @@ node scripts/render_frames.js scene.html --out out.mp4 --seconds 6 --fps 30 --wi
 
 # 5. Encode the final file:
 ffmpeg -i out.mp4 -c:v libx264 -pix_fmt yuv420p -r 30 -c:a aac final.mp4
+# Note: use this command only after the voiceover/music mix step (section 6, step 5).
+# This quick-start render is silent, so for it use `-an` instead of `-c:a aac`
+# (ffmpeg silently ignores `-c:a aac` with no audio input and outputs video-only).
 
 # 6. Watch final.mp4 all the way through. If it looks generic, add one real
 #    detail from your own work before you add any effect.
@@ -155,9 +170,9 @@ The camera for the code timeline: write scenes as plain HTML, render frame by fr
 
 - **Install:** Node.js 22+, ffmpeg, headless Chrome. Then:
   ```bash
-  npx hyperframes init my-video
+  npx hyperframes init my-video   # creates a my-video/ subfolder
   ```
-- **Verify:** `npx hyperframes --version` — expected `0.10.10` (verified here).
+- **Verify:** `npx hyperframes --version` — expected `0.10.11`. (Verified in a scratch test folder outside this repo, `~/workspace/video-tools/hf-test/`; in this repo the same check works with no install — `npx` downloads the CLI on demand.)
 - **Important:** on this VM the HyperFrames render itself is blocked (localhost block — see [section 5](#5-environment-rules-read-before-you-render)). The CLI works; the render goes through the fallback renderer in `scripts/render_frames.js`. On a normal machine the render works directly.
 
 ### Skill 3 — YouTube Research Studio (`03-youtube-research-studio/`)
@@ -187,10 +202,10 @@ Beat and tempo analysis for music — cut the edit on the beat.
   ```
 - **Verify:**
   ```bash
-  python -c "import librosa; print(librosa.__version__)"
-  python scripts/beat_grid.py --help
+  python3 -c "import librosa; print(librosa.__version__)"
+  python3 scripts/beat_grid.py --help
   ```
-  Expected: a version number (verified here: `1.0.1`) and the beat-grid help text. Try it on a real track: `python scripts/beat_grid.py music.mp3 --bpm-hint 120` prints tempo, beat times, downbeats and a cut list (one cut per bar).
+  Expected: a version number (verified here: `1.0.1`) and the beat-grid help text. Try it on a real track: `python3 scripts/beat_grid.py music.mp3 --bpm-hint 120` (your own track — not in the repo) prints tempo, beat times, downbeats and a cut list (one cut per bar). The script also accepts `--start`/`--end` (seconds) to analyse only part of a track.
 
 ### Skill 6 — Plan Griller (`06-plan-griller/`)
 
@@ -238,7 +253,7 @@ Hand-painted character animation kit (p5.js + p5.brush) for the AI series mascot
   ```bash
   node -e "import('three').then(t => console.log('three', t.REVISION))"
   ```
-  Expected: `three 187` (verified here: three r187 installs and imports). Use `import`, not `require()` — `require("three")` is deprecated and prints a warning.
+  Expected: `three 187` (verified in a scratch test folder outside this repo, a sibling under `~/workspace/video-tools/`, not in this repo — to reproduce here, run `npm install three` in the repo root, then the verify command above). Use `import`, not `require()` — `require("three")` is deprecated and prints a warning.
 - **Render:** through the fallback renderer in `scripts/` (see section 5). Viewport 1080x1920 for reels, 1920x1080 for long-form, 30 fps.
 
 ### Skill 11 — Pixel Effects (`11-pixel-effects/`)
@@ -257,7 +272,7 @@ Glow, bloom, vignette and film grain on Three.js scenes. Bloom for glow, Vignett
   ```bash
   npm install @react-three/postprocessing
   ```
-- **Verify:** `npm ls @react-three/postprocessing` — expected `3.2.2` (version confirmed here). Render with the fallback renderer in `scripts/`.
+- **Verify:** `npm ls @react-three/postprocessing` — expected `3.2.2` (version confirmed in a scratch test folder outside this repo, a sibling under `~/workspace/video-tools/`, not in this repo — to reproduce here, run `npm install @react-three/postprocessing` in the repo root, then the verify command above). Render with the fallback renderer in `scripts/`.
 - **Status here:** install path verified; no graded scene rendered yet.
 
 ### Skill 13 — 3D Physics (`13-3d-physics/`)
@@ -268,7 +283,7 @@ Rapier physics in Three.js scenes: falling objects, collisions, dominoes. Use ph
   ```bash
   npm install @react-three/fiber @react-three/rapier
   ```
-- **Verify:** `npm ls @react-three/fiber @react-three/rapier` — expected `9.8.2` and `2.2.0` (versions confirmed here).
+- **Verify:** `npm ls @react-three/fiber @react-three/rapier` — expected `9.8.2` and `2.2.0` (versions confirmed in a scratch test folder outside this repo, a sibling under `~/workspace/video-tools/`, not in this repo — to reproduce here, run `npm install @react-three/fiber @react-three/rapier` in the repo root, then the verify command above).
 - **Status here:** install path verified; no physics scene rendered yet. One collider per object, one gravity direction, a short settle time before the shot starts.
 
 ### Skill 14 — Blender Scenes (`14-blender-scenes/`)
@@ -280,8 +295,10 @@ Drive Blender from an agent for CGI-grade 3D scenes. Only for shots that need CG
   ```bash
   # Blender 3.0+ first (brew on Mac, winget on Windows — see section 1).
   # Then install uv, then set up the MCP server:
-  brew install uv                                  # macOS
-  # curl -LsSf https://astral.sh/uv/install.sh | sh   # Linux
+  # macOS:
+  brew install uv
+  # Linux:
+  curl -LsSf https://astral.sh/uv/install.sh | sh
   uvx mcp-for-blender setup
   ```
   Or use the install script from https://mcp-for-blender.com
@@ -297,7 +314,7 @@ These are the rules from the motion-graphics method skill. They decide what work
 
 ### HyperFrames render is blocked on this VM — use the fallback renderer
 
-The patched Chrome on this VM refuses to load localhost pages, and HyperFrames serves its project over localhost. The HyperFrames CLI itself works (`npx hyperframes --version` → `0.10.10`), but `npx hyperframes render` will not complete here. **Do not promise a HyperFrames render on this VM until that block is fixed.**
+The patched Chrome on this VM refuses to load localhost pages, and HyperFrames serves its project over localhost. The HyperFrames CLI itself works (`npx hyperframes --version` → `0.10.11`), but `npx hyperframes render` will not complete here. **Do not promise a HyperFrames render on this VM until that block is fixed.**
 
 Use the fallback renderer instead. It loads the scene over `file://` and encodes frames with ffmpeg. The scene must define `window.render(t)`:
 
@@ -313,7 +330,7 @@ Verified here: a 2-second test scene rendered to a real H.264 MP4 (20 frames at 
 
 Remotion scenes also serve over localhost, so they hit the same block on this VM. Render them with the fallback renderer, or on the user's Mac.
 
-### Blender work runs on the user's Mac only
+### Blender work runs on a desktop only
 
 The VM has no Blender and no display. All Blender work (skill 14) happens on a desktop. Three.js (skill 10) is the fallback for 3D on the VM.
 
@@ -329,6 +346,8 @@ Final encode command:
 ```bash
 ffmpeg -i in.mp4 -c:v libx264 -pix_fmt yuv420p -r 30 -c:a aac out.mp4
 ```
+
+Note: use `-c:a aac` only when the input has audio (after the voiceover/music mix step). For a silent render, use `-an` instead of `-c:a aac` — ffmpeg silently ignores `-c:a aac` with no audio input and outputs video-only.
 
 Mix audio to **−14 LUFS**: measure first with loudnorm in print mode, then run loudnorm again with the measured values in linear mode. Accept within 2 LU on short clips. A quiet voiceover is the usual reason a finished mix lands below target.
 
@@ -398,8 +417,12 @@ node scripts/render_frames.js scene.html --out scene.mp4 --seconds 6 --fps 30 --
 Generate the voiceover after the picture locks. Chunk a long script and synthesise in parallel, then concatenate (verified here on a 63-second script in 5 chunks):
 
 ```bash
-tts synthesize-script --script script.txt --output voiceover.mp3 --chunk-size 1200
+# Hatch-VM-only step: the `tts` command exists on this VM at /opt/hatch/bin/tts.
+# Normal machines do not have it — use your own TTS tool there.
+tts synthesize-script --script script.txt --speaker "Narrator=avocado_v2:MAI_03" --output voiceover.mp3 --chunk-size 1200
 ```
+
+The script file holds speaker-labeled dialogue, one speaker per line, e.g. `Narrator: ...`. Each `--speaker` maps one speaker name to a voice ID (`Name=voice_id`, repeat per speaker); `--speaker` is required. Voice IDs come from the `tts` tool itself — the default voice is `avocado_v2:MAI_03` (shown by `tts --help`).
 
 Mix voiceover and music, then normalise the mix to −14 LUFS with ffmpeg loudnorm (measure first, then run with the measured values). Keep captions large, high contrast, never more than six words on screen.
 
@@ -407,7 +430,7 @@ Mix voiceover and music, then normalise the mix to −14 LUFS with ffmpeg loudno
 
 ```bash
 # Beat grid for the music track (venv activated):
-python scripts/beat_grid.py music.mp3 --bpm-hint 120
+python3 scripts/beat_grid.py music.mp3 --bpm-hint 120
 
 # Final encode:
 ffmpeg -i edit.mp4 -c:v libx264 -pix_fmt yuv420p -r 30 -c:a aac final.mp4
@@ -438,7 +461,7 @@ QC checklist before handover: watch the finished render once all the way through
 
 ## 8. Using the skills after setup
 
-Each skill folder is self-contained. An AI agent reads the folder's `SKILL.md` and follows it. Most skills need no install — the method is the skill. Where a tool is needed (ffmpeg, Node, Python, Chrome, beat-sync, Blender), that skill's README says so.
+Each skill folder is self-contained. An AI agent reads the folder's `SKILL.md` and follows it. 7 of the 14 skills need no install — the method is the skill. Where a tool is needed (ffmpeg, Node, Python, Chrome, librosa (Beat Sync), Blender), that skill's README says so.
 
 A typical video runs the pipeline in this order:
 
@@ -458,7 +481,7 @@ Helper scripts:
 - [`scripts/render_frames.js`](scripts/render_frames.js) — frame-capture renderer. Loads an HTML scene over `file://`, steps through time, screenshots each frame, encodes to MP4 with ffmpeg. Needs `puppeteer-core`, a headless Chrome (`CHROME_PATH`), and ffmpeg. The scene must define `window.render(t)`.
 - [`scripts/beat_grid.py`](scripts/beat_grid.py) — beat grid for a music track. Prints tempo, beat times, downbeats and a cut list (one cut per bar) as JSON. Needs the venv Python with librosa installed.
 
-Docs: [docs/overview.md](docs/overview.md) (stack overview), [docs/install-order.md](docs/install-order.md) (short install order), [docs/vm-status.md](docs/vm-status.md) (honest per-skill status sheet — what works here vs what needs the user).
+Docs: [docs/overview.md](docs/overview.md) (stack overview), [docs/install-order.md](docs/install-order.md) (short install order), [docs/KINDS.md](docs/KINDS.md) (shot kinds for the edit pipeline), [docs/vm-status.md](docs/vm-status.md) (honest per-skill status sheet — what works here vs what needs the user).
 
 ---
 

@@ -24,6 +24,6 @@
 
 ## Alternatives for better results
 
-- When the shot does not need CGI-grade 3D, build it with the Three.js skill instead. It renders on this VM.
+- When the shot does not need CGI-grade 3D, build it with the 3D Scenes skill instead. It renders on this VM.
 
 - When a launch video needs real product shots, use the launch-shot-library skill instead of a 3D scene.

@@ -10,7 +10,7 @@ A p5.js plus p5.brush starter kit for hand-painted animation. ANIMATION_GUIDE.md
 
 ## Setup
 
-Get the kit files first (see NOTICE.md), then `git clone`, `npm install`, `node render.mjs --clip --out=out/video.mp4`. Needs Node.js, Google Chrome and ffmpeg. Change the canvas in `src/core.js` to 1080x1920 before you animate.
+Get the kit files first (see NOTICE.md), then `git clone`, `npm install`, `node render.mjs --clip --out=out/video.mp4` (untested, path to confirm — render.mjs is inside the kit folder from the source library). Needs Node.js, Google Chrome and ffmpeg. Change the canvas in `src/core.js` to 1080x1920 before you animate.
 
 ## Licence note
 

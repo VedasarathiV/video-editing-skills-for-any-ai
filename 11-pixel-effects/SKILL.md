@@ -2,7 +2,7 @@
 
 ## Pick an effect
 
-- Open the effect catalog and watch the effect before you use it. Pick from the catalog.
+- Open the effect catalog at https://patch-gg.github.io/pixelfx/ (see NOTICE.md) and watch the effect before you use it. Pick from the catalog.
 
 - Use fire, magic, lightning and impacts for motivational reels. Use spawn and death effects for AI series transitions.
 

@@ -10,6 +10,6 @@ Rapier physics in React for react-three-fiber scenes: falling objects, collision
 
 ## Setup
 
-`npm install @react-three/fiber @react-three/rapier`. Build the scene with the three.js skill first, then add physics. One collider per object, one gravity direction, a short settle time before the shot starts.
+`npm install @react-three/fiber @react-three/rapier`. Build the scene with the 3D Scenes skill first, then add physics. One collider per object, one gravity direction, a short settle time before the shot starts.
 
 See `SKILL.md` in this folder for the full method.

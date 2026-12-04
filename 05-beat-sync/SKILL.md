@@ -2,7 +2,7 @@
 
 ## Get the beat grid
 
-- Run `python scripts/beat_grid.py music.mp3 --bpm-hint 120` on the music track. It prints the tempo, the beat times, the downbeats and a cut list with one cut per bar.
+- Run `python ../scripts/beat_grid.py music.mp3 --bpm-hint 120` on the music track. It prints the tempo, the beat times, the downbeats and a cut list with one cut per bar.
 
 - Place cuts on the bar starts it returns. Cut on the beat for energy, cut on the downbeat for a new section.
 
@@ -16,7 +16,7 @@
 
 - When the music has no clear beat, cut on the voiceover pauses instead of forcing a beat grid.
 
-- The helper script lives in `scripts/beat_grid.py` in this repo. It needs a Python environment with librosa installed (`pip install librosa`) — librosa is the audio-analysis tool this skill (Beat Sync) uses.
+- The helper script lives in `../scripts/beat_grid.py` in this repo. It needs a Python environment with librosa installed (`pip install librosa`) — librosa is the audio-analysis tool this skill (Beat Sync) uses.
 
 ## Good output looks like
 

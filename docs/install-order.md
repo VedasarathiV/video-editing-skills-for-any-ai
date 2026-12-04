@@ -25,7 +25,7 @@ No install needed. The method is the skill.
 
 Skill: `03-youtube-research-studio/`
 
-Research what works before you make anything: outliers, hooks, scripts in the creator's voice. The 11 skills live in the skill file and the repo docs — read the one you need and run its steps with your own tools.
+Research what works before you make anything: outliers, hooks, scripts in the creator's voice. The 11 skills live in the source library (see NOTICE.md); this file summarises the 9 used most — read the one you need and run its steps with your own tools.
 
 A free YouTube API key is needed only for view counts and channel stats. Hooks, scripts and study work without it.
 

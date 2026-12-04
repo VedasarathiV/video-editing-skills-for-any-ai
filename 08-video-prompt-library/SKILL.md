@@ -2,13 +2,13 @@
 
 ## Use the prompt libraries
 
-- Open the two prompt libraries and pick a prompt whose shape matches the video. The first library holds 703 prompts across motion graphics, explainers, 3D scenes, games and interactive. The second holds 18 full prompts with 54 cases across 9 technical routes.
+- Open the two prompt libraries (see NOTICE.md) and pick a prompt whose shape matches the video. The first library holds 703 prompts across motion graphics, explainers, 3D scenes, games and interactive. The second holds 18 full prompts with 54 cases across 9 technical routes.
 
 - Copy the prompt structure, not the prompt itself. Keep its inputs, its direction, its build steps and its gotchas, then swap in our topic, our brand and our colours.
 
 - Use the beat-grid structure from the second library. It maps each beat to its visual, its timing and its build step. Build the video beat by beat from the grid.
 
-- Each prompt produces a video — watch it before you commit to the prompt.
+- Check the companion site at https://skillry.dev/ai-videos/opus-5-5 — each prompt produces a video, watch it before you commit to the prompt.
 
 - Keep a shortlist of the five prompts that fit our work best. Reuse them across episodes instead of starting from a new prompt each time.
 

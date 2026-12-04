@@ -14,13 +14,13 @@
 
 ## Build the edit in order
 
-- Start a video with `python tools/edit_kit/new_video.py videos/<name>`. Put the voiceover in audio/voice.mp3.
+- Start a video with the edit kit's new-video tool — the edit-kit tools live in the source library (see NOTICE.md). Put the voiceover in audio/voice.mp3.
 
-- Transcribe with tools/transcribe.py, then tighten pauses and loudness with tools/tighten.py. For our work, skip transcription when we generated the voiceover ourselves. We already know the timings.
+- Transcribe with the source library's transcribe tool, then tighten pauses and loudness with its tighten tool — the edit-kit tools live in the source library (see NOTICE.md). For our work, skip transcription when we generated the voiceover ourselves. We already know the timings.
 
 - Write shots.py with one shot per visual change. Use the kinds from [docs/KINDS.md](../docs/KINDS.md). Word screens, real app screens with markers, b-roll, GIFs and memes, versus cards, bars and gauges, flow diagrams, maps, re-created chats and terminals.
 
-- Build with `python tools/edit_kit/build.py`. Check the storyboard stills first, then render with `npx hyperframes check && npx hyperframes render`.
+- Build with the edit kit's build tool — the edit-kit tools live in the source library (see NOTICE.md). Check the storyboard stills first, then render with `npx hyperframes check && npx hyperframes render`.
 
 ## Keep the design system
 
@@ -32,9 +32,9 @@
 
 ## Render and check
 
-- If HyperFrames render is blocked in your environment (headless Chrome refusing localhost pages), render the shots with the fallback renderer at `scripts/render_frames.js`. We do not use Antigravity: the agent writes the code timeline, the fallback renderer is the camera.
+- If HyperFrames render is blocked in your environment (headless Chrome refusing localhost pages), render the shots with the fallback renderer at `../scripts/render_frames.js`. We do not use Antigravity: the agent writes the code timeline, the fallback renderer is the camera.
 
-- Check the finished video against the script word by word with tools/final_check.py. Fix any shot that does not match what is being said.
+- Check the finished video against the script word by word with the source library's final-check tool — the edit-kit tools live in the source library (see NOTICE.md). Fix any shot that does not match what is being said.
 
 ## Good output looks like
 

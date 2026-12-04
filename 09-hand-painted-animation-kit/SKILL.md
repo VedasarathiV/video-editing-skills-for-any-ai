@@ -10,7 +10,7 @@
 
 ## Build and render
 
-- Install with `git clone` and `npm install`. Render with `node render.mjs --clip --out=out/video.mp4`. It needs Node.js, Google Chrome and ffmpeg.
+- Install with `git clone` and `npm install`. Render with `node render.mjs --clip --out=out/video.mp4` (untested, path to confirm — render.mjs is inside the kit folder from the source library, see NOTICE.md). It needs Node.js, Google Chrome and ffmpeg.
 
 - Change the canvas in src/core.js to 1080x1920 before you animate. The default is 1920x1080 landscape.
 
@@ -26,4 +26,4 @@
 
 - When a painted character is too slow to render, use a Film Style Library style for the same episode instead.
 
-- When the episode needs 3D, use the Three.js skill instead of the painted kit.
+- When the episode needs 3D, use the 3D Scenes skill instead of the painted kit.

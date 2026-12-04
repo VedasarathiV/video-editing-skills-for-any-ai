@@ -6,7 +6,7 @@
 
 ## What it does
 
-124 recipe cards and 150+ shots across 10 categories, drawn from real product pages. Capture the real pages, pick the shots, storyboard the film, animate, cut to the beat, and hand back an editable MP4. Frames come from your own screenshots, never from a video model.
+124 recipe cards and 150+ shots in the source library across 10 categories, drawn from real product pages. Capture the real pages, pick the shots, storyboard the film, animate, cut to the beat, and hand back an editable MP4. Frames come from your own screenshots, never from a video model.
 
 ## Setup
 

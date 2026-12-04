@@ -6,7 +6,7 @@
 
 ## What it does
 
-244 pixel-art effects in categories like moves, fire, explosions, water, ice, lightning, sci-fi, melee, impacts, projectiles, spawn and death, and arcane. Each effect is a small piece of code. Fire, magic, lightning and impacts read well at reel size; spawn and death effects work for AI series transitions.
+244 pixel-art effects in the source library, in categories like moves, fire, explosions, water, ice, lightning, sci-fi, melee, impacts, projectiles, spawn and death, and arcane. Each effect is a small piece of code. Fire, magic, lightning and impacts read well at reel size; spawn and death effects work for AI series transitions.
 
 ## Setup
 

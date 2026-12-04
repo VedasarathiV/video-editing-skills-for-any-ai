@@ -12,7 +12,7 @@
 
 ## Render the scene
 
-- Render frames with the fallback renderer at `scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
+- Render frames with the fallback renderer at `../scripts/render_frames.js`. It loads the scene over file:// and encodes frames with ffmpeg.
 
 - Set the viewport to 1080x1920 for reels and 1920x1080 for long-form. Render at 30 fps unless the brief says otherwise.
 

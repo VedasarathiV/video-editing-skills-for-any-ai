@@ -20,7 +20,7 @@
 
 - For a long script, chunk the voiceover with your TTS tool: write the script as speaker-labelled lines in a text file, synthesise the chunks in parallel and concatenate them. (In our setup this is `tts synthesize-script --script script.txt --output voiceover.mp3 --chunk-size 1200 --speaker Veda=avocado_v2:MAI_03`; verified on a 63-second script in 5 chunks.)
 
-- Get the beat grid before you cut anything to music. Run `python scripts/beat_grid.py music.mp3 --bpm-hint 120` and place cuts on the bar starts it returns.
+- Get the beat grid before you cut anything to music. Run `python ../../scripts/beat_grid.py music.mp3 --bpm-hint 120` and place cuts on the bar starts it returns.
 
 - Use only royalty-free music. Mixkit tracks are free for commercial use. Never use a song whose licence you have not checked.
 

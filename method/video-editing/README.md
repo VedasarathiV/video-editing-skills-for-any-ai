@@ -2,7 +2,7 @@
 
 **Upstream:** Our own method skill. Orchestrates the 14 repo skills into finished edits.
 
-**Status here:** Live here. Verified end to end: test reel, Episode 01 proof clip, recorded-footage edit, 63-second chunked voiceover.
+**Status here:** Live here. Verified end to end (loudness −15 to −16 LUFS in tests, target −14): test reel, Episode 01 proof clip, recorded-footage edit, 63-second chunked voiceover.
 
 ## What it does
 
