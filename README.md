@@ -19,7 +19,7 @@ These skills were built for real video production — long-form YouTube videos, 
 
 ## Install
 
-9 of the 14 skills need no install at all — the method is the skill. You only install the tools, then clone the repo.
+7 of the 14 skills need no install at all — the method is the skill. You only install the tools, then clone the repo.
 
 **1. Prerequisites** — Node 22+, Python 3.10+, ffmpeg 7+, git:
 
@@ -64,6 +64,8 @@ export CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome
 
 ```bash
 npx hyperframes init my-video                         # Skill 2 — HTML-to-Video Renderer
+# Skill 9 — Hand-Painted Animation Kit: get the kit files first (see NOTICE.md),
+# then run npm install inside the kit folder
 npm install three                                      # Skill 10 — 3D Scenes
 npm install @react-three/postprocessing                # Skill 12 — 3D Glow Filters
 npm install @react-three/fiber @react-three/rapier     # Skill 13 — 3D Physics
